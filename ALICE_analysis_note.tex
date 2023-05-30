@@ -7,79 +7,146 @@
 %%%%%%%%%%%%%%%  Title page %%%%%%%%%%%%%%%%%%%%%%%%
 \begin{titlepage}
 
-\PHnumber{ALICE-ANA-2014-xxx} 
-\PHdate{\today}
+	\PHnumber{ALICE-ANA-2014-xxx}
+	\PHdate{\today}
 
-\title{A study of local multiplicity fluctuations in Pb-Pb collisions at 5.02 TeV}
-\ShortTitle{Intermittency 5.02 TeV}
-\author{Salman Khurshid Malik$^{1}$ and Ramni Gupta$^{2}$}
-\author{
-1.2. University of Jammu, Jammu, J\&K, India\\
-}
-\author{Email: salman.khurshid.malik@cern.ch, ramni.gupta@cern.ch}
-\ShortAuthor{ALICE Analysis Note 2023}
-\begin{abstract}
-The search for experimental signatures of the critical point (CP) and quark-hadron phase transition of strongly interacting matter is one of the main objectives of numerous heavy ion collision experiments today.  It is expected that the event-by-event (global) fluctuations of integrated quantities, such as, multiplicity are large approaching the quark-hadron phase phase transition. Also, that the local fluctuations of some observables are sensitive to the behaviour of system at phase transition. The follow a universal power-law and are scale invariant. Local fluctuations using intermittency analysis are detectable using intermittency analysis in the eta-phi phase space, which by the measurement of Normalized Factorial Moments(NFMs). Measurements of NFMs() of charged particles 
-\end{abstract}
+	\title{A study of local multiplicity fluctuations in Pb-Pb collisions at 5.02 TeV}
+	\ShortTitle{Intermittency 5.02 TeV}
+	\author{Salman Khurshid Malik$^{1}$ and Ramni Gupta$^{2}$}
+	\author{
+		1.2. University of Jammu, Jammu, J\&K, India\\
+	}
+	\author{Email: salman.khurshid.malik@cern.ch, ramni.gupta@cern.ch}
+	\ShortAuthor{ALICE Analysis Note 2023}
+	\begin{abstract}
+		The search for experimental signatures of the critical point (CP) and quark-hadron phase transition of strongly interacting matter is one of the main objectives of numerous heavy ion collision experiments today.  It is expected that the event-by-event (global) fluctuations of integrated quantities, such as, multiplicity are large approaching the quark-hadron phase phase transition. Also, that the local fluctuations of some observables are sensitive to the behaviour of system at phase transition. The follow a universal power-law and are scale invariant. Local fluctuations using intermittency analysis are detectable using intermittency analysis in the eta-phi phase space, which works by the measurement of Normalized Factorial Moments (NFM). NFM within the Ginzburg-Landau formalism gives scaling exponent (\nuv) whose universal value for second-order phase transition is predicted to be $\simeq 1.304$ Measurements of NFMs (\fq) of charged particles, it's dependence on the second order and the scaling exponent are reported in Pb-Pb collisions at \sqroot= 5.02 TeV recorded with the ALICE detector. The measurements are performed in the central pseudorapidity region $|\eta| < $0.8 for various ranges of transverse momentum. %% TODO: add something related to conclusions here and that a comparison with 2.76 TeV is also done.
+	\end{abstract}
 \end{titlepage}
 
-%%%%%%%%%%%  subection %%%%%%%%%%%
-\section{Important links}
-\subsection{Twiki Page}
-\subsection{JIRA Ticket}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
-%%%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%  Links %%%%%%%%%%%
+\section*{Important Links}
+\begin{itemize}
+	\item \textbf{Twiki:} \href{https://twiki.cern.ch/twiki/bin/view/Main/RamniGupta?forceShow=1}{Intermittency and Erraticity Analysis: A Study of Local Multiplicity Fluctuations using ALICE}
+	\item \textbf{JIRA tickets:} \begin{enumerate}
+		      \item \href{https://alice.its.cern.ch/jira/browse/PWGCF-100}{PWGCF-100}
+		      \item \href{https://alice.its.cern.ch/jira/browse/PWGCF-204}{PWGCF-204}
+	      \end{enumerate}
+    \item \textbf{Codes:} \href{https://github.com/alisw/AliPhysics/tree/master/PWGCF/EBYE/IntermittencyAnalysis}{AliPhysics/PWGCF/EBYE/IntermittencyAnalysis/}
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%
 \section{Introduction}
-%%%%%%%%%%%%%%%  %%%%%%% %%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Methodology and observable}
 \subsection{Factorial Moments}
 \subsection{Scaling and intermittency index}
-\subsection{Scaling and scaling exponent ($\nu$)}
+\subsection{Scaling and scaling exponent ()}
 %%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
-\begin{figure}
-\centerline{\includegraphics[width=4.in,height=2.5in]{}}
-\caption{Two Dimensional Cartoon}}
-\label{Fig_grid}
-\end{figure}  
+%\begin{figure}
+%\centerline{\includegraphics[width=4.in,height=2.5in]{}}
+%\caption{Two Dimensional Cartoon}}
+%\label{Fig_grid}
+%\end{figure}  
 
-
-%%%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%
 \section{Data and Monte Carlo productions}
-%%%%%%%%%%%%%%%  %%%%%%% %%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+The Pb-Pb collisions data at \sqroot= 5.02 TeV was chosen for this analysis.
+Bad runs were excluded using
+\href{https://alimonitor.cern.ch/configuration/}{RCT}. All datasets and related
+information is listed below:
 
-%%%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%%%%%%%%
+\begin{table}[h]
+	\centering
+	\begin{tabular}{|c|c|c|c|}
+		\hline
+		\textbf{Period} & \textbf{Pass} & \textbf{AOD} & \textbf{Anchored MC} \\
+		\hline
+		\hline
+		LHC15o          & pass2         & AOD252       & LHC20eja HIJING      \\
+		\hline
+		LHC18q          & pass3         & AOD243       & LHC20e3a HIJING      \\
+		\hline
+		LHC18r          & pass3         & AOD243       & LHC20e3a HIJING      \\
+		\hline
+	\end{tabular}
+	\caption{Data sets.}\label{tab:runs}
+\end{table}
+
+\begin{description}
+	\item[LHC15o pass2:] 245146, 245151, 245152, 245231, 245232, 245233, 245259, 245343,
+		245345, 245346, 245347, 245353, 245396, 245397, 245401, 245407, 245409, 245410,
+		245411, 245439, 245441, 245446, 245450, 245453, 245454, 245496, 245497, 245501,
+		245504, 245505, 245507, 245535, 245540, 245542, 245543, 245544, 245545, 245554,
+		245683, 245692, 245702, 245705, 245729, 245731, 245752, 245759, 245766, 245775,
+		245785, 245793, 245829, 245831, 245833, 245923, 245949, 245952, 245954, 245963,
+		246001, 246003, 246012, 246036, 246037, 246042, 246048, 246049, 246052, 246053,
+		246087, 246089, 246113, 246115, 246148, 246151, 246152, 246153, 246178, 246180,
+		246181, 246182, 246185, 246217, 246222, 246225, 246271, 246272, 246275, 246276,
+		246391, 246392, 246424, 246431, 246434, 246750, 246751, 246757, 246758, 246759,
+		246760, 246763, 246765, 246766, 246804, 246805, 246807, 246808, 246809, 246810,
+		246844, 246845, 246846, 246847, 246851, 246858, 246859, 246864, 246865, 246867,
+		246870, 246871, 246928, 246945, 246948, 246982, 246984, 246989, 246991, 246994
+	\item[LHC18q pass3:] 295581, 295584, 295585, 295586, 295587, 295588, 295589, 295610,
+		295611, 295612, 295615, 295665, 295666, 295667, 295668, 295671, 295673, 295675,
+		295676, 295677, 295712, 295714, 295717, 295718, 295719, 295720, 295721, 295723,
+		295725, 295753, 295754, 295755, 295756, 295758, 295759, 295762, 295763, 295786,
+		295788, 295791, 295816, 295818, 295819, 295822, 295825, 295826, 295829, 295831,
+		295853, 295854, 295855, 295856, 295859, 295860, 295861, 295881, 295908, 295909,
+		295910, 295913, 295936, 295937, 295941, 295942, 295943, 295945, 295947, 296016,
+		296060, 296061, 296062, 296063, 296065, 296066, 296068, 296074, 296123, 296132,
+		296133, 296134, 296135, 296142, 296143, 296191, 296192, 296194, 296195, 296196,
+		296197, 296198, 296240, 296241, 296242, 296243, 296244, 296246, 296247, 296269,
+		296270, 296273, 296279, 296280, 296303, 296304, 296307, 296309, 296312, 296375,
+		296376, 296377, 296378, 296379, 296380, 296381, 296383, 296414, 296415, 296419,
+		296420, 296423, 296424, 296433, 296472, 296509, 296510, 296511, 296512, 296514,
+		296516, 296547, 296548, 296549, 296550, 296551, 296552, 296553, 296594, 296615,
+		296616, 296618, 296619, 296621, 296622, 296623
+	\item[LHC18r pass3:] 297117, 297118, 297119, 297123, 297124, 297312, 297315, 297317,
+		297332, 297333, 297335, 297336, 297363, 297366, 297367, 297312, 297315, 297317,
+		297332, 297333, 297335, 297336, 297363, 297366, 297367, 297372, 297379, 297380,
+		297405, 297406, 297413, 297414, 297415, 297441, 297442, 297446, 297450, 297451,
+		297452, 297479, 297481, 297483, 297512, 297537, 297540, 297541, 297542, 297544,
+		297558, 297588, 297590, 297595, 297624
+\end{description}
+
+%%%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%
 \section{Event and track selections}
-%%%%%%%%%%%%%%%  %%%%%%% %%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \subsection{Event selection}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
-\subsection{Track selection}
-
 \subsection{Pile up cuts}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+
+\subsection{Track selection}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Monte Carlo closure}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Systematics}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Observations and results}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Summary and discussion}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{ Links of the PAG presentations}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \end{document}
