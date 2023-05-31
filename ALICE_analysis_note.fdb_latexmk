@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1685487358 "/home/solus/Documents/AnalysisNote/ALICE_analysis_note.tex" "ALICE_analysis_note.pdf" "ALICE_analysis_note" 1685487359 0
+["pdflatex"] 1685497595 "/home/solus/Documents/AnalysisNote/ALICE_analysis_note.tex" "ALICE_analysis_note.pdf" "ALICE_analysis_note" 1685497596 0
   "/home/solus/.texlive2022/texmf-var/web2c/pdftex/pdflatex.fmt" 1685389570 6471144 9dcf52052c0f7ed358e46c5da04bcc5a ""
-  "/home/solus/Documents/AnalysisNote/ALICE_analysis_note.tex" 1685487359 7596 16ea2cb9a9c91a52db5d6bc7cb13c854 ""
+  "/home/solus/Documents/AnalysisNote/ALICE_analysis_note.tex" 1685497596 7588 47b6912a621e1f5a945ed1b33256662a ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc" 1681430400 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/adobe/symbol/psyr.tfm" 1136768653 1408 5937f58aa508ea2cea4901c07d10f5fe ""
@@ -21,7 +21,10 @@
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmr10.tfm" 1136768653 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm" 1136768653 1124 6c73e740cf17375f03eec0ee63599741 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/rsfs/rsfs10.tfm" 1229303445 688 37338d6ab346c2f1466b29e195316aa4 ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb" 1248133631 34811 78b52f49e893bcba91bd7581cdc144c0 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1248133631 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb" 1248133631 36281 c355509802a035cadc5f15869451dcee ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1248133631 35752 024fb6c41858982481f6968b5fc26508 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "/usr/share/texlive/texmf-dist/fonts/type1/urw/symbol/usyr.pfb" 1136849748 33709 b09d2e140b7e807d3a97058263ab6693 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb" 1136849748 44729 811d6c62865936705a31c797a1d5dada ""
@@ -96,12 +99,13 @@
   "/usr/share/texlive/texmf-dist/tex/latex/url/url.sty" 1388531844 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1681430400 40335 3addf1824e6777bf26eeeda15c6ac121 ""
   "/usr/share/texlive/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1685477540 4548428 d8c1eb4c4c2562d685d7b762d52a7755 ""
-  "ALICE_analysis_note.aux" 1685487359 2562 0afadceb71a6aadceb3630c5418d06b3 "pdflatex"
-  "ALICE_analysis_note.out" 1685487359 2457 2b90ef2dcde9d3eaae3c872b74d120c5 "pdflatex"
-  "ALICE_analysis_note.tex" 1685487359 7596 16ea2cb9a9c91a52db5d6bc7cb13c854 ""
+  "ALICE_analysis_note.aux" 1685497596 2737 061390aa3e426b99d9c6e9a5d28c3add "pdflatex"
+  "ALICE_analysis_note.out" 1685497596 2457 2b90ef2dcde9d3eaae3c872b74d120c5 "pdflatex"
+  "ALICE_analysis_note.tex" 1685497596 7588 47b6912a621e1f5a945ed1b33256662a ""
   "ALICE_analysis_notes.cls" 1685475938 22170 597f95852d6e8e17d46b10b213b3fc3a ""
   "alicelogo.pdf" 1685475938 91277 d98b4e9c6156bd7d6f44e4f917a61e11 ""
   "cernlogo.pdf" 1685475938 2329 ee6584e7558b2dc8e5bd45ab1418e076 ""
+  "figures/phasespace.pdf" 1685497521 70449 ae94ce339eb537f261cefca8fe390b07 ""
   "functions.tex" 1685481845 602 eaf006b822f17b8219e33813676b60aa ""
   (generated)
   "ALICE_analysis_note.aux"
