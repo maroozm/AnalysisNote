@@ -1,3 +1,45 @@
-\begin{thebibliography}{}
+\begin{thebibliography}{1}
+
+\bibitem{NA49:2015lkz}
+T.~Anticic et~al.
+\newblock {Measurement of event-by-event transverse momentum and multiplicity
+  fluctuations using strongly intensive measures $\Delta[P_T, N]$ and
+  $\Sigma[P_T, N]$ in nucleus-nucleus collisions at the CERN Super Proton
+  Synchrotron}.
+\newblock {\em Phys. Rev. C}, 92(4):044905, 2015.
+
+\bibitem{Aoki:2006br}
+Y.~Aoki, Z.~Fodor, S.~D. Katz, and K.~K. Szabo.
+\newblock {The QCD transition temperature: Results with physical masses in the
+  continuum limit}.
+\newblock {\em Phys. Lett. B}, 643:46--54, 2006.
+
+\bibitem{BIALAS1986703}
+A.~Bialas and R.~Peschanski.
+\newblock Moments of rapidity distributions as a measure of short-range
+  fluctuations in high-energy collisions.
+\newblock {\em Nuclear Physics B}, 273(3):703--718, 1986.
+
+\bibitem{BIALAS1988857}
+A.~Bialas and R.~Peschanski.
+\newblock Intermittency in multiparticle production at high energy.
+\newblock {\em Nuclear Physics B}, 308(4):857--867, 1988.
+
+\bibitem{Hwa:2014jea}
+Rudolph~C. Hwa.
+\newblock {Recognizing Critical Behavior amidst Minijets at the Large Hadron
+  Collider}.
+\newblock {\em Adv. High Energy Phys.}, 2015:526908, 2015.
+
+\bibitem{Hwa:2011bu}
+Rudolph~C. Hwa and C.~B. Yang.
+\newblock {Local Multiplicity Fluctuations as a Signature of Critical
+  Hadronization at LHC}.
+\newblock {\em Phys. Rev. C}, 85:044914, 2012.
+
+\bibitem{STAR:2023jpm}
+{Energy Dependence of Intermittency for Charged Hadrons in Au+Au Collisions at
+  RHIC}.
+\newblock 1 2023.
 
 \end{thebibliography}
