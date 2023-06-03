@@ -148,9 +148,23 @@ For this analysis, several event-selection criteria were used:
 \begin{itemize}
 \item MB-trigger selection with \textbf{AliVEvent::kINT7}, which corresponds to the coincidence between the trigger inputs from V0A and V0C detectors.
 \item the position of primary vertex was required to be within 10 cm from the nominal interaction point $z = 0$. Additionally, the number of contributors to the primary vertex is required to be greater than zero.
-\item 
-\item 
+
 \end{itemize}
+\begin{figure}
+  \centering
+  \begin{tabular}{cc}
+    \includegraphics[width=0.45\textwidth]{./figures/beVzpup.png} &
+    \includegraphics[width=0.45\textwidth]{./figures/afVzpup.png} \\
+    (a) & (b)  \\
+    \\
+    \includegraphics[width=0.45\textwidth]{./figures/beV0Mpup.png} &
+    \includegraphics[width=0.45\textwidth]{./figures/afV0Mpup.png} \\
+    (c)  & (d)  \\
+  \end{tabular}
+  \caption{Four Figures in a 2x2 Grid}
+  \label{fig:grid}
+\end{figure}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
@@ -159,7 +173,7 @@ For this analysis, several event-selection criteria were used:
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \subsection{Pile up cuts}
-
+ The pileup cuts defined in \textbf{AliEventCuts} class are used for both LHC15o and LHC18q,r. The cust are described on \href{https://twiki.cern.ch/twiki/bin/view/ALICE/AliDPGtoolsPileup}{twiki}.
 \subsection{Track selection}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
