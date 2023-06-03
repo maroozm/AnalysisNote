@@ -47,18 +47,37 @@ Bialas and Peschanski argued for the manifestation of \emph{intermittency}, a ph
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Methodology and observable}
-
-\begin{figure}
-\centerline{\includegraphics[scale=0.7]{./figures/phasespace.pdf}}
-\caption{phase space}
-\label{Fig_grid}
-\end{figure}  
-
+In order to study the scale-invariant distribution of particle multiplicities in phase space, various statistical tools are used to study the many particle states of strongly interacting produced. The integrated form of these tools (\emph{inclusive q-particle distributions}) over phase space domains, provides us not only the expected multiplicities of particles, but also their fluctuations~\cite{DeWolf:1995nyp}. These distributions are then integrated over a domain of phase space. Final conclusions are drawn based on how the multiplicities scale as a fucntion of the number of bins in phase space.  
 \subsection{Factorial Moments}
-\subsection{Scaling and intermittency index}
-\subsection{Scaling and scaling exponent ()}
-%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
+Consider a $(\eta, \phi)$ phase space divided into $M^{D}$ non-overlapping bins (in this case, $M^{2}$ bins) as shown in Fig.~\ref{phasespace}, where D is the dimensionality of the phase space. Let $n_{m}$ be the multiplicity of the particles in some $m_{th}$ bin. Normalized factorial moments (NFMs)~\cite{BIALAS1986703,BIALAS1988857} can then be defined and averaged over bins to measure local multiplicity fluctuations. Thus, NFMs are a promising tools to study correlation phenomena because they are not only sensitive to the form of the particle distribution but also depend on the correlations between bins. NFMs are defined as:
 
+\begin{equation}
+  F_q(M) = \frac{\frac{1}{N}\sum_{e=1}^{N} \frac{1}{M} \sum_{m=1}^{M} f_q(n_{me})}{\Big(\frac{1}{N}\sum_{e=1}^{N} \frac{1}{M} \sum_{m=1}^{M} f_1(n_{me})\Big)^q}
+\end{equation}
+\begin{figure}
+  \centering
+  \includegraphics[width=0.6\columnwidth]{./figures/phasespace.pdf}
+  \caption{Illustration showing $(\eta, \phi)$ phase space divided into $M^{2}$ bins.}
+  \label{phasespace}
+\end{figure}
+with $f_q(n_{me}) = \prod_{j=0}^{q-1}(n_{me}-j)$, where $e$ stands for the event, $q$ is the order of the moments and is always $\geq 2$. The particlular form that NFMs, \fq~might take with the number of bins depends on how the points are distributed in the phase space and whether this distribution form any possible fractal form. If the set of points forms any scale-invariant pattern at some characteristic length, it is expected that NFMs follow a scaling law. NFMs will then be invariant under rescaling or changing the bin size, and this is a characteristic of the critical systems. In the context of heavy-ion collisions, it is called $intermittency$ and defined as:
+\begin{equation}
+  F_q(M) \propto (M^{D})^{\phi_q}
+  \label{eq:mscaling}
+\end{equation}
+$\phi_q$ are associated intermittency indices and are constant for a given $q$. Equation~\ref{eq:mscaling} (\emph{M-scaling}) implies a dynamics invariant by a particular scale. The signals of phase transition that has fluctuations of all scales can then be possibly observed using intermittency measurements~\cite{BIALAS1991436}. 
+\subsection{Fscaling and scaling exponent}
+Intermittency has also been studied within the framework of Ginzburg-Landau theory~\cite{PhysRevLett.69.741}, where a promising relation between different orders of NFMs is proposed to follow with a high degree of accuracy.
+\begin{equation}
+  F_q(M) \propto F_2(M)^{\beta_q}
+  \label{eq:fscaling}
+\end{equation}
+where, $\beta_q = \phi_q/\phi_2$. Equation~\ref{eq:fscaling} is called \emph{F-scaling}. F-scaling has been found in hadronic and nuclear colisions both phenomenologically and theoretically. It has also been validated in quantum optics~\cite{YOUNG1994325}. Intermittency index, $\phi_q$ depends on the critical parameters which are unknown in heavy-ion collisions but it is proposed that they might change with the temperature of the system~\cite{PhysRevLett.69.741}. $\beta_q$ is different, in the sense, that it doesn't depend on those critical parameters. This implies that even if M-scaling is absent in a system, it is still feasible to look for F-scaling. $\beta_q$ is described quantitatively by scaling exponent, $\nu$ as~\cite{PhysRevD.47.2773}:
+\begin{equation}
+  \beta_q \propto (q-1)^\nu
+\end{equation}
+Scaling exponent, $\nu$ is independent of the parameters used in Ginzburg-Landau theory. $\nu$ for NFMs is used to relate observables on multiplicity fluctuations to some kind of predictable properties of the QCD phase transition. Its value is 1.304 based on Ginzburg-Landau theory and 1.0 from the 2D Ising model calculations~\cite{PhysRevLett.69.741,PhysRevD.47.2773}.
+%%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
 
 %%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%
 \section{Data and Monte Carlo productions}
@@ -124,6 +143,14 @@ information is listed below:
 
 %%%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%
 \section{Event and track selections}
+
+For this analysis, several event-selection criteria were used:
+\begin{itemize}
+\item MB-trigger selection with \textbf{AliVEvent::kINT7}, which corresponds to the coincidence between the trigger inputs from V0A and V0C detectors.
+\item the position of primary vertex was required to be within 10 cm from the nominal interaction point $z = 0$. Additionally, the number of contributors to the primary vertex is required to be greater than zero.
+\item 
+\item 
+\end{itemize}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%

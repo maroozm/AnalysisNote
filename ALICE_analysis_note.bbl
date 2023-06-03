@@ -1,4 +1,4 @@
-\begin{thebibliography}{1}
+\begin{thebibliography}{10}
 
 \bibitem{NA49:2015lkz}
 T.~Anticic et~al.
@@ -41,5 +41,32 @@ Rudolph~C. Hwa and C.~B. Yang.
 {Energy Dependence of Intermittency for Charged Hadrons in Au+Au Collisions at
   RHIC}.
 \newblock 1 2023.
+
+\bibitem{DeWolf:1995nyp}
+E.~A. De~Wolf, I.~M. Dremin, and W.~Kittel.
+\newblock {Scaling laws for density correlations and fluctuations in
+  multiparticle dynamics}.
+\newblock {\em Phys. Rept.}, 270:1--141, 1996.
+
+\bibitem{BIALAS1991436}
+A.~Bialas and R.C. Hwa.
+\newblock Intermittency parameters as a possible signal for quark-gluon plasma
+  formation.
+\newblock {\em Physics Letters B}, 253(3):436--438, 1991.
+
+\bibitem{PhysRevLett.69.741}
+Rudolph~C. Hwa and M.~T. Nazirov.
+\newblock Intermittency in second-order phase transitions.
+\newblock {\em Phys. Rev. Lett.}, 69:741--744, Aug 1992.
+
+\bibitem{YOUNG1994325}
+M.R. Young, Y.~Qu, Surendra Singh, and Rudolph~C. Hwa.
+\newblock Scaling behavior of photon number fluctuations at laser threshold.
+\newblock {\em Optics Communications}, 105(5):325--329, 1994.
+
+\bibitem{PhysRevD.47.2773}
+Rudolph~C. Hwa.
+\newblock Scaling exponent of multiplicity fluctuation in phase transition.
+\newblock {\em Phys. Rev. D}, 47:2773--2781, Apr 1993.
 
 \end{thebibliography}
