@@ -76,6 +76,7 @@
 \renewcommand{\rmdefault}{ptm}
 \usepackage{mathptmx}
 
+
 \RequirePackage{graphicx,amsmath,amssymb,array,tabularx,url,xspace,subfigure}
 \RequirePackage{ifthen}
  
