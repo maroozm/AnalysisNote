@@ -162,12 +162,12 @@ For this analysis, several event-selection criteria were used:
 \begin{figure}
   \centering
   \begin{tabular}{cc}
-    \includegraphics[width=0.45\textwidth]{./figures/beVzpup.png} &
-    \includegraphics[width=0.45\textwidth]{./figures/afVzpup.png} \\
+    \includegraphics[width=0.35\textwidth]{./figures/beVzpup.png} &
+    \includegraphics[width=0.35\textwidth]{./figures/afVzpup.png} \\
     (a) & (b)  \\
     \\
-    \includegraphics[width=0.45\textwidth]{./figures/beV0Mpup.png} &
-    \includegraphics[width=0.45\textwidth]{./figures/afV0Mpup.png} \\
+    \includegraphics[width=0.35\textwidth]{./figures/beV0Mpup.png} &
+    \includegraphics[width=0.35\textwidth]{./figures/afV0Mpup.png} \\
     (c)  & (d)  \\
   \end{tabular}
   \caption{Position of primary vertex from the interaction point (a) before, and (b) after pileup cut. Correlation between TPC tracks and V0M multiplicity (a) before, and (b) after pileup cut.}
@@ -189,6 +189,7 @@ Previous study has been  done by ALICE Collaboration, for Pb-Pb at \sqroot = 2.7
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Monte Carlo closure}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+The Monte Carlo closure test is performed for Pb-Pb collisions at \sqroot = 5.02 TeV for second-order NFM (\ref{eq:fscaling}). The ratio of the reconstructed and generated values of second-order NFM is shown in Figure \ref{fig:mcclosure} for filter 768 and 128. It should be noted that a 2\% closure acceptance range has been in the previous analysis at 2.76 TeV. Additionally, only those points will be used to calculate the value of $\nu$ which fall within the accepted closure. Figure \ref{fig:closureacc} shows the closure ranges of 2\%, 1\% and 0.5\% for $ 0.4 \leq p_T \leq 1.0$ and filterbit768.
 \begin{figure}
   \centering
   \begin{tabular}{cc}
@@ -201,8 +202,8 @@ Previous study has been  done by ALICE Collaboration, for Pb-Pb at \sqroot = 2.7
 \end{figure}
 \begin{figure}
   \centering
-  \includegraphics[width=0.4\columnwidth]{./figures/15o/closure46128.png}
-  \caption{2\% closure acceptance.}
+  \includegraphics[width=0.45\columnwidth]{./figures/15o/closure41768.png}
+  \caption{Closure acceptance ranges for filterbit 768 for $ 0.4 \leq p_T \leq 1.0$. }
   \label{fig:closureacc}
 \end{figure}
 %%%%%%%%%%%  subection %%%%%%%%%%%
@@ -212,17 +213,64 @@ Previous study has been  done by ALICE Collaboration, for Pb-Pb at \sqroot = 2.7
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Observations and results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Using the points within the closure acceptance, the value of $\nu$ is calculated for $ 0.4 \leq p_T \leq 1.0$ and filterbit 768. The results are shown in Figure \ref{fig:results2per} for 2\% closure acceptance, Figure \ref{fig:results1per} for 1\% acceptance and Figure \ref{fig:resultsp5per} for 0.5\% acceptance. The value of the scaling exponent, $\nu$ are given in Table \ref{tab:valnu}. Comparison of the results with the HIJING is shown in Figure \ref{fig:datavsmc} for 0.5\% acceptance. The analysis will be extended to higher $M$ region to check scaling and the effect on scaling exponent, $\nu$. However, the study is under progress to include cuts in order to improve closure so that a higher $M$ region can be used for the analysis.
 \begin{figure}
   \centering
   \begin{tabular}{ccc}
-    \includegraphics[width=0.31\textwidth]{./figures/15o/ms41768.png} &
-    \includegraphics[width=0.31\textwidth]{./figures/15o/fs41768.png} &
-    \includegraphics[width=0.31\textwidth]{./figures/15o/nu41768.png} \\    
+    \includegraphics[width=0.31\textwidth]{./figures/15o/ms2per41768.png} &
+    \includegraphics[width=0.31\textwidth]{./figures/15o/fs2per41768.png} &
+    \includegraphics[width=0.31\textwidth]{./figures/15o/nu2per41768.png} \\    
     (a) & (b) & (c)  \\
   \end{tabular}
-  \caption{(a)$\ln F_q(M) vs \ln(M)$ (b)$\ln F_q(M) vs \ln(M)$ and (c)Scaling sxponent, $\nu$ for$ 0.4 \leq p_T \leq 1.0$. }
-  \label{fig:results}
+  \caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 2\% acceptance. }
+  \label{fig:results2per}
 \end{figure}
+
+\begin{figure}
+	\centering
+	\begin{tabular}{ccc}
+	  \includegraphics[width=0.31\textwidth]{./figures/15o/ms1per41768.png} &
+	  \includegraphics[width=0.31\textwidth]{./figures/15o/fs1per41768.png} &
+	  \includegraphics[width=0.31\textwidth]{./figures/15o/nu1per41768.png} \\    
+	  (a) & (b) & (c)  \\
+	\end{tabular}
+	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 1\% acceptance. }
+	\label{fig:results1per}
+  \end{figure}
+
+  \begin{figure}
+	\centering
+	\begin{tabular}{ccc}
+	  \includegraphics[width=0.31\textwidth]{./figures/15o/msp5per41768.png} &
+	  \includegraphics[width=0.31\textwidth]{./figures/15o/fsp5per41768.png} &
+	  \includegraphics[width=0.31\textwidth]{./figures/15o/nup5per41768.png} \\    
+	  (a) & (b) & (c)  \\
+	\end{tabular}
+	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 0.5\% acceptance. }
+	\label{fig:resultsp5per}
+  \end{figure}
+  \begin{table}[h]
+	\centering
+	\begin{tabular}{|c|c|c|c|}
+		\hline
+		\textbf{Value} & \textbf{Closure} \\
+		\hline
+		\hline
+		1.39 $\pm$ 0.02          & 2\%     \\
+		\hline
+		1.47 $\pm$ 0.01          & 1\%       \\
+		\hline
+		1.46 $\pm$ 0.01          & 0.5\%     \\
+		\hline
+	\end{tabular}
+	\caption{Scaling exponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ within different closure ranges .}\label{tab:valnu}
+\end{table}
+  \begin{figure}
+	\centering
+	\includegraphics[width=0.8\columnwidth]{./figures/15o/compHIJ41768.png}
+	\caption{Comparison of data with HIJING for $ 0.4 \leq p_T \leq 1.0$, different orders ($q$) of NFM  and 0.5\% closre acceptance.}
+	\label{fig:datavsmc}
+  \end{figure}
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Summary and discussion}
@@ -231,7 +279,12 @@ The study reports the results for intermittency analysis of charged particles in
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{ Links of the PAG presentations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+\begin{itemize}
+\item [28/04/2022] \href{https://indico.cern.ch/event/1115817/}{https://indico.cern.ch/event/1115817/}
+\item [18/08/2022] \href{https://indico.cern.ch/event/1183646/}{https://indico.cern.ch/event/1183646/}
+\item [02/03/2023] \href{https://indico.cern.ch/event/1260649/}{https://indico.cern.ch/event/1260649/}
+\item [16/03/2023] \href{https://indico.cern.ch/event/1260655/}{https://indico.cern.ch/event/1260655/}
+\end{itemize}
 \bibliographystyle{unsrt}
 \bibliography{ALICE_analysis_note.bib}
 \end{document}
