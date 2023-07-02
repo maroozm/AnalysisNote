@@ -23,6 +23,8 @@
 	\end{abstract}
 \end{titlepage}
 
+\tableofcontents
+\newpage
 %%%%%%%%%%%  Links %%%%%%%%%%%
 \section*{Important Links}
 \begin{itemize}
@@ -31,7 +33,7 @@
 		      \item \href{https://alice.its.cern.ch/jira/browse/PWGCF-100}{PWGCF-100}
 		      \item \href{https://alice.its.cern.ch/jira/browse/PWGCF-204}{PWGCF-204}
 	      \end{enumerate}
-    \item \textbf{Codes:} \href{https://github.com/alisw/AliPhysics/tree/master/PWGCF/EBYE/IntermittencyAnalysis}{AliPhysics/PWGCF/EBYE/IntermittencyAnalysis/}
+	\item \textbf{Codes:} \href{https://github.com/alisw/AliPhysics/tree/master/PWGCF/EBYE/IntermittencyAnalysis}{AliPhysics/PWGCF/EBYE/IntermittencyAnalysis/}
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -39,44 +41,106 @@
 %%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%
 \section{Introduction}
 
-In heavy-ion experiments, increase in collision energy for nucleus-nucleus collisions has made the role of the multi-particle production and the collective effects of particle interaction much more significant. Specifically, the collective aspects of the system has fundamental significance for the description of processes such as hadronization. The task to search for QCD critical point and quark-hadron phase transition has been one of the main objectives in heavy-ion experiments~\cite{NA49:2015lkz,Aoki:2006br}. The question regarding these processes are yet to be answered. The methods of statistical physics, which are also applicable to the processes of multiparticle production can be used to investigate the multplicity distribtuions and particle correlations. These can be used to get a deeper insight into quark-hadron (also vice-versa) phase transition and critical point as the fluctuations increase as a statistical system goes through phase-transition. It is evident that such fluctuations exist in the multi-particle production processes. The question is whether they have a dynamical or statistical origin and thus, whether the underlying probability density is conitnous or intermittency.
+In heavy-ion experiments, increase in collision energy for nucleus-nucleus
+collisions has made the role of the multi-particle production and the
+collective effects of particle interaction much more significant. Specifically,
+the collective aspects of the system has fundamental significance for the
+description of processes such as hadronization. The task to search for QCD
+critical point and quark-hadron phase transition has been one of the main
+objectives in heavy-ion experiments~\cite{NA49:2015lkz,Aoki:2006br}. The
+question regarding these processes are yet to be answered. The methods of
+statistical physics, which are also applicable to the processes of
+multiparticle production can be used to investigate the multplicity
+distribtuions and particle correlations. These can be used to get a deeper
+insight into quark-hadron (also vice-versa) phase transition and critical point
+as the fluctuations increase as a statistical system goes through
+phase-transition. It is evident that such fluctuations exist in the
+multi-particle production processes. The question is whether they have a
+dynamical or statistical origin and thus, whether the underlying probability
+density is conitnous or intermittency.
 \par
-Bialas and Peschanski argued for the manifestation of \emph{intermittency}, a phenomenon well known in fluid dynamics to explain high multiplcity events (JACEE) in small pseudo-rapidity region~\cite{BIALAS1986703,BIALAS1988857}. They argued that existence of intermittency will not only imply dynamical fluctuations bust also self-similarity with respect to the size of phase-space volume. The method proposed is to calculated factorial moments of the multiplicty distributions as a function of phase-space resolution.These studies have further been suggested at LHC energies in~\cite{Hwa:2014jea,Hwa:2011bu} and then recently studied in~\cite{STAR:2023jpm}.
+Bialas and Peschanski argued for the manifestation of \emph{intermittency}, a
+phenomenon well known in fluid dynamics to explain high multiplcity events
+(JACEE) in small pseudo-rapidity region~\cite{BIALAS1986703,BIALAS1988857}.
+They argued that existence of intermittency will not only imply dynamical
+fluctuations bust also self-similarity with respect to the size of phase-space
+volume. The method proposed is to calculated factorial moments of the
+multiplicty distributions as a function of phase-space resolution.These studies
+have further been suggested at LHC energies in~\cite{Hwa:2014jea,Hwa:2011bu}
+and then recently studied in~\cite{STAR:2023jpm}.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Methodology and observable}
-In order to study the scale-invariant distribution of particle multiplicities in phase space, various statistical tools are used to study the many particle states of strongly interacting produced. The integrated form of these tools (\emph{inclusive q-particle distributions}) over phase space domains, provides us not only the expected multiplicities of particles, but also their fluctuations~\cite{DeWolf:1995nyp}. These distributions are then integrated over a domain of phase space. Final conclusions are drawn based on how the multiplicities scale as a fucntion of the number of bins in phase space.  
+In order to study the scale-invariant distribution of particle multiplicities
+in phase space, various statistical tools are used to study the many particle
+states of strongly interacting produced. The integrated form of these tools
+(\emph{inclusive q-particle distributions}) over phase space domains, provides
+us not only the expected multiplicities of particles, but also their
+fluctuations~\cite{DeWolf:1995nyp}. These distributions are then integrated
+over a domain of phase space. Final conclusions are drawn based on how the
+multiplicities scale as a fucntion of the number of bins in phase space.
 \subsection{Factorial Moments}
-Consider a $(\eta, \phi)$ phase space divided into $M^{D}$ non-overlapping bins (in this case, $M^{2}$ bins) as shown in Fig.~\ref{phasespace}, where D is the dimensionality of the phase space. Let $n_{m}$ be the multiplicity of the particles in some $m_{th}$ bin. Normalized factorial moments (NFMs)~\cite{BIALAS1986703,BIALAS1988857} can then be defined and averaged over bins to measure local multiplicity fluctuations. Thus, NFMs are a promising tools to study correlation phenomena because they are not only sensitive to the form of the particle distribution but also depend on the correlations between bins. NFMs are defined as:
+Consider a $(\eta, \phi)$ phase space divided into $M^{D}$ non-overlapping bins
+(in this case, $M^{2}$ bins) as shown in Fig.~\ref{phasespace}, where D is the
+dimensionality of the phase space. Let $n_{m}$ be the multiplicity of the
+particles in some $m_{th}$ bin. Normalized factorial moments
+(NFMs)~\cite{BIALAS1986703,BIALAS1988857} can then be defined and averaged over
+bins to measure local multiplicity fluctuations. Thus, NFMs are a promising
+tools to study correlation phenomena because they are not only sensitive to the
+form of the particle distribution but also depend on the correlations between
+bins. NFMs are defined as:
 
 \begin{equation}
-  F_q(M) = \frac{\frac{1}{N}\sum_{e=1}^{N} \frac{1}{M} \sum_{m=1}^{M} f_q(n_{me})}{\Big(\frac{1}{N}\sum_{e=1}^{N} \frac{1}{M} \sum_{m=1}^{M} f_1(n_{me})\Big)^q}
+	F_q(M) = \frac{\frac{1}{N}\sum_{e=1}^{N} \frac{1}{M} \sum_{m=1}^{M} f_q(n_{me})}{\Big(\frac{1}{N}\sum_{e=1}^{N} \frac{1}{M} \sum_{m=1}^{M} f_1(n_{me})\Big)^q}
 \end{equation}
 \begin{figure}
-  \centering
-  \includegraphics[width=0.6\columnwidth]{./figures/phasespace.pdf}
-  \caption{Illustration showing $(\eta, \phi)$ phase space divided into $M^{2}$ bins.}
-  \label{phasespace}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/psp.png}
+	\caption{Illustration showing $(\eta, \phi)$ phase space divided into $M^{2}$ bins.}
+	\label{phasespace}
 \end{figure}
 with $f_q(n_{me}) = \prod_{j=0}^{q-1}(n_{me}-j)$, where $e$ stands for the event, $q$ is the order of the moments and is always $\geq 2$. The particlular form that NFMs, \fq~might take with the number of bins depends on how the points are distributed in the phase space and whether this distribution form any possible fractal form. If the set of points forms any scale-invariant pattern at some characteristic length, it is expected that NFMs follow a scaling law. NFMs will then be invariant under rescaling or changing the bin size, and this is a characteristic of the critical systems. In the context of heavy-ion collisions, it is called $intermittency$ and defined as:
 \begin{equation}
-  F_q(M) \propto (M^{D})^{\phi_q}
-  \label{eq:mscaling}
+	F_q(M) \propto (M^{D})^{\phi_q}
+	\label{eq:mscaling}
 \end{equation}
-$\phi_q$ are associated intermittency indices and are constant for a given $q$. Equation~\ref{eq:mscaling} (\emph{M-scaling}) implies a dynamics invariant by a particular scale. The signals of phase transition that has fluctuations of all scales can then be possibly observed using intermittency measurements~\cite{BIALAS1991436}. 
+$\phi_q$ are associated intermittency indices and are constant for a given $q$. Equation~\ref{eq:mscaling} (\emph{M-scaling}) implies a dynamics invariant by a particular scale. The signals of phase transition that has fluctuations of all scales can then be possibly observed using intermittency measurements~\cite{BIALAS1991436}.
 \subsection{Fscaling and scaling exponent}
-Intermittency has also been studied within the framework of Ginzburg-Landau theory~\cite{PhysRevLett.69.741}, where a promising relation between different orders of NFMs is proposed to follow with a high degree of accuracy.
+Intermittency has also been studied within the framework of Ginzburg-Landau
+theory~\cite{PhysRevLett.69.741}, where a promising relation between different
+orders of NFMs is proposed to follow with a high degree of accuracy.
 \begin{equation}
-  F_q(M) \propto F_2(M)^{\beta_q}
-  \label{eq:fscaling}
+	F_q(M) \propto F_2(M)^{\beta_q}
+	\label{eq:fscaling}
 \end{equation}
 where, $\beta_q = \phi_q/\phi_2$. Equation~\ref{eq:fscaling} is called \emph{F-scaling}. F-scaling has been found in hadronic and nuclear colisions both phenomenologically and theoretically. It has also been validated in quantum optics~\cite{YOUNG1994325}. Intermittency index, $\phi_q$ depends on the critical parameters which are unknown in heavy-ion collisions but it is proposed that they might change with the temperature of the system~\cite{PhysRevLett.69.741}. $\beta_q$ is different, in the sense, that it doesn't depend on those critical parameters. This implies that even if M-scaling is absent in a system, it is still feasible to look for F-scaling. $\beta_q$ is described quantitatively by scaling exponent, $\nu$ as~\cite{PhysRevD.47.2773}:
 \begin{equation}
-  \beta_q \propto (q-1)^\nu
+	\beta_q \propto (q-1)^\nu
 \end{equation}
 Scaling exponent, $\nu$ is independent of the parameters used in Ginzburg-Landau theory. $\nu$ for NFMs is used to relate observables on multiplicity fluctuations to some kind of predictable properties of the QCD phase transition. Its value is 1.304 based on Ginzburg-Landau theory and 1.0 from the 2D Ising model calculations~\cite{PhysRevLett.69.741,PhysRevD.47.2773}.
+\par
+Self-similarity and scaling are typical characteristics of fractal systems.
+Such complex systems have not only been identified via intermittency in
+experimental distributions but also via the fractal
+parameters~\cite{Sarkisian:1993pi,1993PhLB..318..568S}. Intermittency index,
+$\phi_q$ is related to the fractal dimension, $D_q$ as: Intermittency index,
+$\phi_q$ is related to the fractal dimension, $D_q$ as:
+\begin{equation}
+	D_q = 1 - \frac{\phi_q}{q-1}
+	\label{eq:fractal}
+\end{equation}
+The generalized fractal (Renyi) dimensions, $D_q$ are independent of $q$ for a mono-fractal system. Following this definition in~\cite{Bialas:1990vh}, a coefficient $\lambda_q$ was discussed in the context of different phases of multiparticle systems. $\lambda_q$ is defined as:
+\begin{equation}
+	\lambda_q = \frac{\phi_q + 1}{q}
+	\label{eq:lambda}
+\end{equation}
+
+The presence of a non-thermal phase transition will have a minimum value of
+coefficient $\lambda_q$ at a critical temperature, $T_c$. This is because the
+fractal dimension, $D_q$ will be a maximum at $T_c$ and the intermittency
+index, $\phi_q$ will be a minimum.
 %%%%%%%%%%%  %%%%%%%%% %%%%%%%%%%%
 
 %%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%%%
@@ -103,43 +167,44 @@ information is listed below:
 	\end{tabular}
 	\caption{Data sets.}\label{tab:runs}
 \end{table}
-
-\begin{description}
-	\item[LHC15o pass2:] 245146, 245151, 245152, 245231, 245232, 245233, 245259, 245343,
-		245345, 245346, 245347, 245353, 245396, 245397, 245401, 245407, 245409, 245410,
-		245411, 245439, 245441, 245446, 245450, 245453, 245454, 245496, 245497, 245501,
-		245504, 245505, 245507, 245535, 245540, 245542, 245543, 245544, 245545, 245554,
-		245683, 245692, 245702, 245705, 245729, 245731, 245752, 245759, 245766, 245775,
-		245785, 245793, 245829, 245831, 245833, 245923, 245949, 245952, 245954, 245963,
-		246001, 246003, 246012, 246036, 246037, 246042, 246048, 246049, 246052, 246053,
-		246087, 246089, 246113, 246115, 246148, 246151, 246152, 246153, 246178, 246180,
-		246181, 246182, 246185, 246217, 246222, 246225, 246271, 246272, 246275, 246276,
-		246391, 246392, 246424, 246431, 246434, 246750, 246751, 246757, 246758, 246759,
-		246760, 246763, 246765, 246766, 246804, 246805, 246807, 246808, 246809, 246810,
-		246844, 246845, 246846, 246847, 246851, 246858, 246859, 246864, 246865, 246867,
-		246870, 246871, 246928, 246945, 246948, 246982, 246984, 246989, 246991, 246994
-	\item[LHC18q pass3:] 295581, 295584, 295585, 295586, 295587, 295588, 295589, 295610,
-		295611, 295612, 295615, 295665, 295666, 295667, 295668, 295671, 295673, 295675,
-		295676, 295677, 295712, 295714, 295717, 295718, 295719, 295720, 295721, 295723,
-		295725, 295753, 295754, 295755, 295756, 295758, 295759, 295762, 295763, 295786,
-		295788, 295791, 295816, 295818, 295819, 295822, 295825, 295826, 295829, 295831,
-		295853, 295854, 295855, 295856, 295859, 295860, 295861, 295881, 295908, 295909,
-		295910, 295913, 295936, 295937, 295941, 295942, 295943, 295945, 295947, 296016,
-		296060, 296061, 296062, 296063, 296065, 296066, 296068, 296074, 296123, 296132,
-		296133, 296134, 296135, 296142, 296143, 296191, 296192, 296194, 296195, 296196,
-		296197, 296198, 296240, 296241, 296242, 296243, 296244, 296246, 296247, 296269,
-		296270, 296273, 296279, 296280, 296303, 296304, 296307, 296309, 296312, 296375,
-		296376, 296377, 296378, 296379, 296380, 296381, 296383, 296414, 296415, 296419,
-		296420, 296423, 296424, 296433, 296472, 296509, 296510, 296511, 296512, 296514,
-		296516, 296547, 296548, 296549, 296550, 296551, 296552, 296553, 296594, 296615,
-		296616, 296618, 296619, 296621, 296622, 296623
-	\item[LHC18r pass3:] 297117, 297118, 297119, 297123, 297124, 297312, 297315, 297317,
-		297332, 297333, 297335, 297336, 297363, 297366, 297367, 297312, 297315, 297317,
-		297332, 297333, 297335, 297336, 297363, 297366, 297367, 297372, 297379, 297380,
-		297405, 297406, 297413, 297414, 297415, 297441, 297442, 297446, 297450, 297451,
-		297452, 297479, 297481, 297483, 297512, 297537, 297540, 297541, 297542, 297544,
-		297558, 297588, 297590, 297595, 297624
-\end{description}
+\iffalse
+	\begin{description}
+		\item[LHC15o pass2:] 245146, 245151, 245152, 245231, 245232, 245233, 245259, 245343,
+			245345, 245346, 245347, 245353, 245396, 245397, 245401, 245407, 245409, 245410,
+			245411, 245439, 245441, 245446, 245450, 245453, 245454, 245496, 245497, 245501,
+			245504, 245505, 245507, 245535, 245540, 245542, 245543, 245544, 245545, 245554,
+			245683, 245692, 245702, 245705, 245729, 245731, 245752, 245759, 245766, 245775,
+			245785, 245793, 245829, 245831, 245833, 245923, 245949, 245952, 245954, 245963,
+			246001, 246003, 246012, 246036, 246037, 246042, 246048, 246049, 246052, 246053,
+			246087, 246089, 246113, 246115, 246148, 246151, 246152, 246153, 246178, 246180,
+			246181, 246182, 246185, 246217, 246222, 246225, 246271, 246272, 246275, 246276,
+			246391, 246392, 246424, 246431, 246434, 246750, 246751, 246757, 246758, 246759,
+			246760, 246763, 246765, 246766, 246804, 246805, 246807, 246808, 246809, 246810,
+			246844, 246845, 246846, 246847, 246851, 246858, 246859, 246864, 246865, 246867,
+			246870, 246871, 246928, 246945, 246948, 246982, 246984, 246989, 246991, 246994
+		\item[LHC18q pass3:] 295581, 295584, 295585, 295586, 295587, 295588, 295589, 295610,
+			295611, 295612, 295615, 295665, 295666, 295667, 295668, 295671, 295673, 295675,
+			295676, 295677, 295712, 295714, 295717, 295718, 295719, 295720, 295721, 295723,
+			295725, 295753, 295754, 295755, 295756, 295758, 295759, 295762, 295763, 295786,
+			295788, 295791, 295816, 295818, 295819, 295822, 295825, 295826, 295829, 295831,
+			295853, 295854, 295855, 295856, 295859, 295860, 295861, 295881, 295908, 295909,
+			295910, 295913, 295936, 295937, 295941, 295942, 295943, 295945, 295947, 296016,
+			296060, 296061, 296062, 296063, 296065, 296066, 296068, 296074, 296123, 296132,
+			296133, 296134, 296135, 296142, 296143, 296191, 296192, 296194, 296195, 296196,
+			296197, 296198, 296240, 296241, 296242, 296243, 296244, 296246, 296247, 296269,
+			296270, 296273, 296279, 296280, 296303, 296304, 296307, 296309, 296312, 296375,
+			296376, 296377, 296378, 296379, 296380, 296381, 296383, 296414, 296415, 296419,
+			296420, 296423, 296424, 296433, 296472, 296509, 296510, 296511, 296512, 296514,
+			296516, 296547, 296548, 296549, 296550, 296551, 296552, 296553, 296594, 296615,
+			296616, 296618, 296619, 296621, 296622, 296623
+		\item[LHC18r pass3:] 297117, 297118, 297119, 297123, 297124, 297312, 297315, 297317,
+			297332, 297333, 297335, 297336, 297363, 297366, 297367, 297312, 297315, 297317,
+			297332, 297333, 297335, 297336, 297363, 297366, 297367, 297372, 297379, 297380,
+			297405, 297406, 297413, 297414, 297415, 297441, 297442, 297446, 297450, 297451,
+			297452, 297479, 297481, 297483, 297512, 297537, 297540, 297541, 297542, 297544,
+			297558, 297588, 297590, 297595, 297624
+	\end{description}
+\fi
 
 %%%%%%%%%%%%%%%  Section %%%%%%%%%%%%%%%
 \section{Event and track selections}
@@ -149,141 +214,329 @@ information is listed below:
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 For this analysis, several event-selection criteria were used:
 \begin{itemize}
-\item MB-trigger selection with \textbf{AliVEvent::kINT7}, which corresponds to the coincidence between the trigger inputs from V0A and V0C detectors.
-\item the position of primary vertex was required to be within 10 cm from the nominal interaction point $z = 0$. 
-\item Additionally, only those events are considered where accepted charged particle track contributors to the reconstruction of primary vertex are greater than zero. This eliminates the possibility of including those events that appear as peak at the nominal interaction position.
+	\item MB-trigger selection with \textbf{AliVEvent::kINT7}, which corresponds to the
+	      coincidence between the trigger inputs from V0A and V0C detectors.
+	\item the position of primary vertex was required to be within 10 cm from the nominal
+	      interaction point $z = 0$.
+	\item Additionally, only those events are considered where accepted charged particle
+	      track contributors to the reconstruction of primary vertex are greater than
+	      zero. This eliminates the possibility of including those events that appear as
+	      peak at the nominal interaction position.
 \end{itemize}
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \subsection{Pile up cuts}
- The pileup cuts defined in \textbf{AliEventCuts} class are used for both LHC15o and LHC18q,r. The cuts are described on \href{https://twiki.cern.ch/twiki/bin/view/ALICE/AliDPGtoolsPileup}{twiki}. The correlation between TPC tracks and V0M are shown in Figure \ref{fig:pileup}.
- \par
- In case of HIJING anchored to LHC18q,r and LHC5o passs2, pileup is simulated to better match the TPC performance observed in data. Helper methods exist in AliAnalysisUtils to tag MC particle generated in out of bunch pileup collisions and also the events with generated pileup. The methods used are: IsParticleFromOutOfBunchPileupCollision(Int\_t index, AliMCEvent* mcEv) IsPileupInGeneratedEvent(AliAODMCHeader* aodMCHeader, TString genname="") respectively.
+The pileup cuts defined in \textbf{AliEventCuts} class are used for both LHC15o
+and LHC18q,r. The cuts are described on
+\href{https://twiki.cern.ch/twiki/bin/view/ALICE/AliDPGtoolsPileup}{twiki}. The
+correlation between TPC tracks and V0M are shown in Figure \ref{fig:pileup}.
+\par
+In case of HIJING anchored to LHC18q,r and LHC5o passs2, pileup is simulated to
+better match the TPC performance observed in data. Helper methods exist in
+AliAnalysisUtils to tag MC particle generated in out of bunch pileup collisions
+and also the events with generated pileup. The methods used are:
+IsParticleFromOutOfBunchPileupCollision(Int\_t index, AliMCEvent* mcEv)
+IsPileupInGeneratedEvent(AliAODMCHeader* aodMCHeader, TString genname="")
+respectively.
 \begin{figure}
-  \centering
-  \begin{tabular}{cc}
-    \includegraphics[width=0.35\textwidth]{./figures/beVzpup.png} &
-    \includegraphics[width=0.35\textwidth]{./figures/afVzpup.png} \\
-    (a) & (b)  \\
-    \\
-    \includegraphics[width=0.35\textwidth]{./figures/beV0Mpup.png} &
-    \includegraphics[width=0.35\textwidth]{./figures/afV0Mpup.png} \\
-    (c)  & (d)  \\
-  \end{tabular}
-  \caption{Position of primary vertex from the interaction point (a) before, and (b) after pileup cut. Correlation between TPC tracks and V0M multiplicity (a) before, and (b) after pileup cut.}
-  \label{fig:pileup}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.35\textwidth]{./figures/beVzpup.png}  &
+		\includegraphics[width=0.35\textwidth]{./figures/afVzpup.png}        \\
+		(a)                                                            & (b) \\
+		\\
+		\includegraphics[width=0.35\textwidth]{./figures/beV0Mpup.png} &
+		\includegraphics[width=0.35\textwidth]{./figures/afV0Mpup.png}       \\
+		(c)                                                            & (d) \\
+	\end{tabular}
+	\caption{Position of primary vertex from the interaction point (a) before, and (b) after pileup cut. Correlation between TPC tracks and V0M multiplicity (a) before, and (b) after pileup cut.}
+	\label{fig:pileup}
 \end{figure}
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \subsection{Track selection}
-Hybrid set of tracks are used via filterbit 768 (the combination of 256, global hybrid tracks and 512, global constrained hybrid tracks). This involves:
+\label{sec:trackselection}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Hybrid set of tracks are used via filterbit 768 (the combination of 256, global
+hybrid tracks and 512, global constrained hybrid tracks). This involves:
 \begin{itemize}
-\item minimum number of TPC clusters $<$  70.
-\item $\chi^{2}$ fraction of shared TPC clusters $<$ 0.4.
-\item $\chi^{2}$ per point of the momentum fit in the ITS $<$ 36.
-\item DCA cuts: D$_{xy} <$ 2.4cm, D$_z <$ 3.2 cm.
+	\item minimum number of TPC clusters $<$ 70.
+	\item $\chi^{2}$ fraction of shared TPC clusters $<$ 0.4.
+	\item $\chi^{2}$ per point of the momentum fit in the ITS $<$ 36.
+	\item DCA cuts: D$_{xy} <$ 2.4cm, D$_z <$ 3.2 cm.
 \end{itemize}
+Additionally, the following shared TPC clusters fraction and TPC findable clusters fraction cuts are used:
+\begin{itemize}
+	\item sharedcls/ncls $<$ 0.3.
+	\item sharedcls/ncrows $<$ 0.25
+	\item ncrows/findablecls $>$ 0.85
+\end{itemize}
+where, $sharedcls$ is the number of shared TPC clusters, $ncls$ is the number of TPC clusters, $ncrows$ is the number of crossed TPC rows, and $findablecls$ is the number of findable TPC clusters.
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/merged/sharedclsfradata.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/merged/findableclsfradata.png}     \\
+		(a)                                                                           & (b) \\
+	\end{tabular}
+	\caption{Shared TPC clusters fraction (a) and TPC findable clusters fraction (b) distributions for data.}
+	\label{fig:sharedclsfrac}
+\end{figure}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \par
-Previous study has been  done by ALICE Collaboration, for Pb-Pb at \sqroot = 2.76 TeV.
+Previous study has been done by ALICE Collaboration, for Pb-Pb at \sqroot =
+2.76 TeV. Figure \ref{fig:multicomp} shows the multiplicity distribution for
+the data comparing multiplcity in $0.4 < p_T < 0.6$ GeV/c in Run2 and Run1.
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/merged/multicomp.png}
+	\caption{Multiplicity distribution for data comparing multiplcity in $0.4 <
+			p_T < 0.6$ GeV/c in Run2 and Run1.}
+	\label{fig:multicomp}
+\end{figure}
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Monte Carlo closure}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-The Monte Carlo closure test is performed for Pb-Pb collisions at \sqroot = 5.02 TeV for second-order NFM (\ref{eq:fscaling}). The ratio of the reconstructed and generated values of second-order NFM is shown in Figure \ref{fig:mcclosure} for filter 768 and 128. It should be noted that a 2\% closure acceptance range has been in the previous analysis at 2.76 TeV. Additionally, only those points will be used to calculate the value of $\nu$ which fall within the accepted closure. Figure \ref{fig:closureacc} shows the closure ranges of 2\%, 1\% and 0.5\% for $ 0.4 \leq p_T \leq 1.0$ and filterbit768.
-\begin{figure}
-  \centering
-  \begin{tabular}{cc}
-    \includegraphics[width=0.45\textwidth]{./figures/15o/ra41768.png} &
-    \includegraphics[width=0.45\textwidth]{./figures/15o/ra41128.png} \\
-    (a) & (b)  \\
-  \end{tabular}
-  \caption{MonteCarlo closure test for Pb-Pb collisions at 5.02 TeV for filterbit (a)768 (b)128 for $ 0.4 \leq p_T \leq 1.0$. }
-  \label{fig:mcclosure}
-\end{figure}
-\begin{figure}
-  \centering
-  \includegraphics[width=0.45\columnwidth]{./figures/15o/closure41768.png}
-  \caption{Closure acceptance ranges for filterbit 768 for $ 0.4 \leq p_T \leq 1.0$. }
-  \label{fig:closureacc}
-\end{figure}
+The Monte Carlo closure test is performed for Pb-Pb collisions at \sqroot =
+5.02 TeV for second-order NFM (\ref{eq:fscaling}). It should be noted that a
+2\% closure acceptance range has been in the previous analysis at 2.76 TeV.
+This meant that only those points were used to calculate the value of $\nu$
+which fell within the 2\% closure range. However, in this analysis, different
+closure studies were to done to get the best closure range ($\sim$ 1\%).
+
 %%%%%%%%%%%  subection %%%%%%%%%%%
-%section{Systematics}
+\subsection{Two Track Resolution}
+\label{sec:twotrack}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Pairs of tracks that have small momentum difference and are close in azimuthal
+angle are correlated due to the finite resolution of the detector. This
+correlation is called two-track resolution. These reconstruction effects may
+affect the closure results in this case. The two-track resolution is calculated
+using the following equation:
+\begin{equation}
+	\label{eq:twotrack}
+	\Delta \Phi^* = \Delta \Phi_1 - \Delta \Phi_2 + arcsin(\frac{z.e.B_Z.R}{2.p_{T1}}) - arcsin(\frac{z.e.B_Z.R}{2.p_{T2}})
+\end{equation}
+
+where, $\Delta \Phi^*$ is the true angular distance between the two tracks,
+$\Delta \Phi_1$ and $\Delta \Phi_2$ are the reconstructed angular distances of
+the two tracks, $z$ is the charge of the particle, $e$ is the charge of the
+electron, $B_Z$ is the magnetic field, $R$ is the radius of the TPC, and
+$p_{T1}$ and $p_{T2}$ are the transverse momenta of the two tracks. The
+two-track resolution is calculated for the reconstructed tracks.
+
+%%%%%%%%%%%  subection %%%%%%%%%%%
+\subsection{Shared Fraction}
+\label{sec:sharedfraction}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Number of shared clusters means the number of TPC pad rows that are shared
+between two tracks. The shared fraction is calculated using the following
+equation:
+\begin{equation}
+	\label{eq:sharedfraction}
+	f_{shared} = \frac{N_{shared}}{N_{total}}
+\end{equation}
+where, $N_{shared}$ is the number of shared clusters and $N_{total}$ is the total number of clusters. The shared fraction is calculated for the reconstructed tracks. Generally, a cut of 5\% is used. However, in this analysis, different shared fraction cuts were used as the effect of shared clusters on the closure results was not known.
+
+%%%%%%%%%%%  subection %%%%%%%%%%%
+\subsection{Shared and Findable Clusters}
+\label{sec:sharedfindable}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+In this check, shared cluster fraction was calculated using the ration of
+number of TPC clusters shared between two tracks to the total number of TPC
+clusters. The findable cluster fraction was calculated using the number of
+crossed TPC rows to the number of findable clusters. The number of findable
+clusters is the number of clusters that can be reconstructed in the TPC. In
+addition to this, a cut on the number of shared TPC clusters to the number of
+crossed TPC rows was also used.
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/closurecomparisonbin1.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/clourecomparisonbin2.png}        \\
+		(a)                                                                         & (b) \\
+	\end{tabular}
+	\caption{MonteCarlo closure checks for (a)$ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$. TPCcls are the cuts described in Section \ref{sec:sharedfindable}, F$_{share}$ is described in Section \ref{sec:sharedfraction}, and TwoTrack is described in Section \ref{sec:twotrack}.}
+	\label{fig:mcclosurechecks}
+\end{figure}
+\par
+Figure \ref{fig:mcclosurechecks} shows the above mentioned closure checks for
+two different $p_T$ bins widely studied at 2.76 TeV. The checks were also
+studied for other $p_T$ bins. \emph{TwoTrack} (Section~\ref{sec:twotrack}) cuts
+used in the figure are: $\Delta \eta < 0.012$ and $\Delta \Phi^* < 0.007$.
+\emph{TPCcls} (Section~\ref{sec:sharedfindable}) cuts used in the figure are:
+sharedcls/ncls $<$ 0.3, sharedcls/ncrows $<$ 0.25 and ncrows/findablecls $>$
+0.85. For \emph{F$_{share}$} (Section \ref{sec:sharedfraction}), different cut
+percentages are shown. All these checks were also varied but not included in
+the figure to avoid cluttering. It can be easily seen that the red ($TPCcls$)
+and black (without any cuts) markers are falling within the 1\% non-closure
+range. Hence, the cuts in Section~\ref{sec:sharedfindable} are used as default
+in this analysis and thus, they were mentioned in the previous
+section~\ref{sec:trackselection}. Figure \ref{fig:closurefinal} shows the final
+MonteCarlo closure for two different $p_T$ bins with the reconstructed and
+generated results. Figure \ref{fig:closurefinal2} shows the same for the other
+$p_T$ bins as well.
+
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratio46.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratio41.png}       \\
+		(a)                                                                         & (b) \\
+	\end{tabular}
+	\caption{Final MonteCarlo closure for (a)$ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
+	\label{fig:closurefinal}
+\end{figure}
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/merged/hijing/closurecomp.png}
+	\caption{Figure showing the final MonteCarlo closure for different $p_T$ bins with the shaded region showing the 1\% non-closure.}
+	\label{fig:closurefinal2}
+\end{figure}
+
+\iffalse
+	Additionally, only those points will be used to calculate the value of $\nu$ which fall within the accepted closure. Figure \ref{fig:closureacc} shows the closure ranges of 2\%, 1\% and 0.5\% for $ 0.4 \leq p_T \leq 1.0$ and filterbit768.
+	\begin{figure}
+		\centering
+		\begin{tabular}{cc}
+			\includegraphics[width=0.45\textwidth]{./figures/15o/ra41768.png} &
+			\includegraphics[width=0.45\textwidth]{./figures/15o/ra41128.png}       \\
+			(a)                                                               & (b) \\
+		\end{tabular}
+		\caption{MonteCarlo closure test for Pb-Pb collisions at 5.02 TeV for filterbit (a)768 (b)128 for $ 0.4 \leq p_T \leq 1.0$. }
+		\label{fig:mcclosure}
+	\end{figure}
+
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.45\columnwidth]{./figures/15o/closure41768.png}
+		\caption{Closure acceptance ranges for filterbit 768 for $ 0.4 \leq p_T \leq 1.0$. }
+		\label{fig:closureacc}
+	\end{figure}
+\fi
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Observations and results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-Using the points within the closure acceptance, the value of $\nu$ is calculated for $ 0.4 \leq p_T \leq 1.0$ and filterbit 768. The results are shown in Figure \ref{fig:results2per} for 2\% closure acceptance, Figure \ref{fig:results1per} for 1\% acceptance and Figure \ref{fig:resultsp5per} for 0.5\% acceptance. The value of the scaling exponent, $\nu$ are given in Table \ref{tab:valnu}. Comparison of the results with the HIJING is shown in Figure \ref{fig:datavsmc} for 0.5\% acceptance. The analysis will be extended to higher $M$ region to check scaling and the effect on scaling exponent, $\nu$. However, the study is under progress to include cuts in order to improve closure so that a higher $M$ region can be used for the analysis.
+Using the points within the closure acceptance, the value of $\nu$ is
+calculated for $ 0.4 \leq p_T \leq 1.0$ and filterbit 768. The results are
+shown in Figure \ref{fig:results2per} for 2\% closure acceptance, Figure
+\ref{fig:results1per} for 1\% acceptance and Figure \ref{fig:resultsp5per} for
+0.5\% acceptance. The value of the scaling exponent, $\nu$ are given in Table
+\ref{tab:valnu}. Comparison of the results with the HIJING is shown in Figure
+\ref{fig:datavsmc} for 0.5\% acceptance. The analysis will be extended to
+higher $M$ region to check scaling and the effect on scaling exponent, $\nu$.
+However, the study is under progress to include cuts in order to improve
+closure so that a higher $M$ region can be used for the analysis.
 \begin{figure}
-  \centering
-  \begin{tabular}{ccc}
-    \includegraphics[width=0.31\textwidth]{./figures/15o/ms2per41768.png} &
-    \includegraphics[width=0.31\textwidth]{./figures/15o/fs2per41768.png} &
-    \includegraphics[width=0.31\textwidth]{./figures/15o/nu2per41768.png} \\    
-    (a) & (b) & (c)  \\
-  \end{tabular}
-  \caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 2\% acceptance. }
-  \label{fig:results2per}
+	\centering
+	\begin{tabular}{ccc}
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/mscaling.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/fscaling.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/nu.png}             \\
+		(a)                                                                   & (b) & (c) \\
+	\end{tabular}
+	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ . }
+	\label{fig:results41}
+\end{figure}
+
+\iffalse
+\begin{figure}
+	\centering
+	\begin{tabular}{ccc}
+		\includegraphics[width=0.31\textwidth]{./figures/15o/ms1per41768.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/15o/fs1per41768.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/15o/nu1per41768.png}             \\
+		(a)                                                                   & (b) & (c) \\
+	\end{tabular}
+	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 1\% acceptance. }
+	\label{fig:results1per}
 \end{figure}
 
 \begin{figure}
 	\centering
 	\begin{tabular}{ccc}
-	  \includegraphics[width=0.31\textwidth]{./figures/15o/ms1per41768.png} &
-	  \includegraphics[width=0.31\textwidth]{./figures/15o/fs1per41768.png} &
-	  \includegraphics[width=0.31\textwidth]{./figures/15o/nu1per41768.png} \\    
-	  (a) & (b) & (c)  \\
-	\end{tabular}
-	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 1\% acceptance. }
-	\label{fig:results1per}
-  \end{figure}
-
-  \begin{figure}
-	\centering
-	\begin{tabular}{ccc}
-	  \includegraphics[width=0.31\textwidth]{./figures/15o/msp5per41768.png} &
-	  \includegraphics[width=0.31\textwidth]{./figures/15o/fsp5per41768.png} &
-	  \includegraphics[width=0.31\textwidth]{./figures/15o/nup5per41768.png} \\    
-	  (a) & (b) & (c)  \\
+		\includegraphics[width=0.31\textwidth]{./figures/15o/msp5per41768.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/15o/fsp5per41768.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/15o/nup5per41768.png}             \\
+		(a)                                                                    & (b) & (c) \\
 	\end{tabular}
 	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 0.5\% acceptance. }
 	\label{fig:resultsp5per}
-  \end{figure}
-  \begin{table}[h]
+\end{figure}
+
+\fi
+
+
+\begin{table}[h]
 	\centering
 	\begin{tabular}{|c|c|c|c|}
 		\hline
-		\textbf{Value} & \textbf{Closure} \\
+		\textbf{Value}  & \textbf{Closure} \\
 		\hline
 		\hline
-		1.39 $\pm$ 0.02          & 2\%     \\
+		1.39 $\pm$ 0.02 & 2\%              \\
 		\hline
-		1.47 $\pm$ 0.01          & 1\%       \\
+		1.47 $\pm$ 0.01 & 1\%              \\
 		\hline
-		1.46 $\pm$ 0.01          & 0.5\%     \\
+		1.46 $\pm$ 0.01 & 0.5\%            \\
 		\hline
 	\end{tabular}
 	\caption{Scaling exponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ within different closure ranges .}\label{tab:valnu}
 \end{table}
-  \begin{figure}
+\begin{figure}
 	\centering
-	\includegraphics[width=0.8\columnwidth]{./figures/15o/compHIJ41768.png}
-	\caption{Comparison of data with HIJING for $ 0.4 \leq p_T \leq 1.0$, different orders ($q$) of NFM  and 0.5\% closre acceptance.}
+	\includegraphics[width=0.8\columnwidth]{./figures/merged/data/datavshijing.png}
+	\caption{Comparison of data with HIJING for $ 0.4 \leq p_T \leq 1.0$, different orders ($q$) of NFM.}
 	\label{fig:datavsmc}
-  \end{figure}
+\end{figure}
+
+
+%%%%%%%%%%%  subection %%%%%%%%%%%
+%section{Systematics}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% create 3 x 6 table
+\begin{table}
+	\centering
+	\begin{tabular}{ |c|c|c|}
+		\hline
+		Systematic observable        & Standard                                                                                 & Variation                  \\
+		\hline
+		\hline
+		event vertex $z$             & 10 cm                                                                                    & 7 cm                       \\
+		\hline
+		filterbit                    & 768                                                                                      & 128                        \\
+		\hline
+		min $\#$ of TPC crossed rows & 80                                                                                       & 100                        \\
+		\hline
+		DCA$z$                       & 3.2 cm (FB 768)                                                                          & 1 cm (FB 128)              \\
+		\hline
+		B-field polarity             & both                                                                                     & positive, negative         \\
+		\hline
+		shared cluster fraction      & \begin{tabular}{@{}c@{}}sharedcls/ncls $<$ 0.3 \\ sharedcls/ncrows $<$ 0.25\end{tabular} & sharedcls/ncls $<$ 0.3     \\
+		\hline
+		findable cluster fraction    & ncrows/findablecls $>$ 0.85                                                              & ncrows/findablecls $>$ 0.9 \\
+		\hline
+	\end{tabular}
+	\caption{Table showing the Systematic Variation cuts.}
+	\label{tab:systematics}
+\end{table}
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Summary and discussion}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-The study reports the results for intermittency analysis of charged particles in Pb-Pb collisions at 5.02 TeV for various $p_T$ bin widths at 0-5\% centrality and midrapidity $|\eta| < 0.8$.
+The study reports the results for intermittency analysis of charged particles
+in Pb-Pb collisions at 5.02 TeV for various $p_T$ bin widths at 0-5\%
+centrality and midrapidity $|\eta| < 0.8$.
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{ Links of the PAG presentations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{itemize}
-\item [28/04/2022] \href{https://indico.cern.ch/event/1115817/}{https://indico.cern.ch/event/1115817/}
-\item [18/08/2022] \href{https://indico.cern.ch/event/1183646/}{https://indico.cern.ch/event/1183646/}
-\item [02/03/2023] \href{https://indico.cern.ch/event/1260649/}{https://indico.cern.ch/event/1260649/}
-\item [16/03/2023] \href{https://indico.cern.ch/event/1260655/}{https://indico.cern.ch/event/1260655/}
+	\item [28/04/2022] \href{https://indico.cern.ch/event/1115817/}{https://indico.cern.ch/event/1115817/}
+	\item [18/08/2022] \href{https://indico.cern.ch/event/1183646/}{https://indico.cern.ch/event/1183646/}
+	\item [02/03/2023] \href{https://indico.cern.ch/event/1260649/}{https://indico.cern.ch/event/1260649/}
+	\item [16/03/2023] \href{https://indico.cern.ch/event/1260655/}{https://indico.cern.ch/event/1260655/}
 \end{itemize}
 \bibliographystyle{unsrt}
 \bibliography{ALICE_analysis_note.bib}
