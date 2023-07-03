@@ -287,13 +287,19 @@ where, $sharedcls$ is the number of shared TPC clusters, $ncls$ is the number of
 Previous study has been done by ALICE Collaboration, for Pb-Pb at \sqroot =
 2.76 TeV. Figure \ref{fig:multicomp} shows the multiplicity distribution for
 the data comparing multiplcity in $0.4 < p_T < 0.6$ GeV/c in Run2 and Run1.
+
 \begin{figure}
 	\centering
-	\includegraphics[width=0.6\columnwidth]{./figures/merged/multicomp.png}
-	\caption{Multiplicity distribution for data comparing multiplcity in $0.4 <
-			p_T < 0.6$ GeV/c in Run2 and Run1.}
+	\begin{tabular}{cc}
+		\includegraphics[width=0.47\textwidth]{./figures/multicompbin1.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/multicompbin2.png}     \\
+		(a)                                                                           & (b) \\
+	\end{tabular}
+	\caption{Multiplicity distribution for data comparing multiplcity in (a) $0.4 <
+	p_T < 0.6$ GeV/c (b) $0.4 < p_T < 1.0$ GeV/c in Run2 and Run1 datasets.}
 	\label{fig:multicomp}
 \end{figure}
+
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Monte Carlo closure}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -420,15 +426,11 @@ $p_T$ bins as well.
 \section{Observations and results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 Using the points within the closure acceptance, the value of $\nu$ is
-calculated for $ 0.4 \leq p_T \leq 1.0$ and filterbit 768. The results are
-shown in Figure \ref{fig:results2per} for 2\% closure acceptance, Figure
-\ref{fig:results1per} for 1\% acceptance and Figure \ref{fig:resultsp5per} for
-0.5\% acceptance. The value of the scaling exponent, $\nu$ are given in Table
-\ref{tab:valnu}. Comparison of the results with the HIJING is shown in Figure
-\ref{fig:datavsmc} for 0.5\% acceptance. The analysis will be extended to
-higher $M$ region to check scaling and the effect on scaling exponent, $\nu$.
-However, the study is under progress to include cuts in order to improve
-closure so that a higher $M$ region can be used for the analysis.
+calculated for $ 0.4 \leq p_T \leq 1.0$. The results are
+shown in Figure \ref{fig:results41}. The value of the scaling exponent, $\nu$ are given in Table
+\ref{tab:valnu} for other $p_T$ bins as well. 
+Comparison of the results with the HIJING is shown in Figure \ref{fig:mscalingcomp}
+\ref{fig:datavsmc} for $ 0.4 \leq p_T \leq 1.0$. The results are also compared to 2.76 TeV
 \begin{figure}
 	\centering
 	\begin{tabular}{ccc}
@@ -437,8 +439,27 @@ closure so that a higher $M$ region can be used for the analysis.
 		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/nu.png}             \\
 		(a)                                                                   & (b) & (c) \\
 	\end{tabular}
-	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ . }
+	\caption{(a) $\ln F_q(M)$ vs $\ln(M)$, (b) $\ln F_2(M)$ vs $\ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ . }
 	\label{fig:results41}
+\end{figure}
+
+\begin{figure}
+	\centering
+	\begin{tabular}{ccc}
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dq.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dqval.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/lambda.png}             \\
+		(a)                                                                   & (b) & (c) \\
+	\end{tabular}
+	\caption{(a) Fitting to get value of $\phi_q$, and (b) Fractal dimension $D_q$ vs $q$, and (c) $\lambda_q$ vs $q$ for $ 0.4 \leq p_T \leq 1.0$ . }
+	\label{fig:results41frac}
+\end{figure}
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/mscalingcomp2.png}
+	\caption{Comparison of $ln F_q(M)$ vs $ln(M)$ between 2.76 TeV and 5.02 TeV for $ 0.4 \leq p_T \leq 1.0$. }
+	\label{fig:mscalingcomp}
 \end{figure}
 
 \iffalse
@@ -453,6 +474,8 @@ closure so that a higher $M$ region can be used for the analysis.
 	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 1\% acceptance. }
 	\label{fig:results1per}
 \end{figure}
+
+
 
 \begin{figure}
 	\centering
@@ -473,17 +496,19 @@ closure so that a higher $M$ region can be used for the analysis.
 	\centering
 	\begin{tabular}{|c|c|c|c|}
 		\hline
-		\textbf{Value}  & \textbf{Closure} \\
+		\hline
+		\textbf{Value}  & \textbf{$p_T$} \\
 		\hline
 		\hline
-		1.39 $\pm$ 0.02 & 2\%              \\
+		1.48 $\pm$ 0.01 & 0.4 $\leq p_T \leq$ 1.0 \\
 		\hline
-		1.47 $\pm$ 0.01 & 1\%              \\
+		1.39 $\pm$ 0.02 & 0.4 $\leq p_T \leq$ 0.6 \\
 		\hline
-		1.46 $\pm$ 0.01 & 0.5\%            \\
+		1.46 $\pm$ 0.03 & 0.6 $\leq p_T \leq$ 1.0 \\
 		\hline
 	\end{tabular}
-	\caption{Scaling exponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ within different closure ranges .}\label{tab:valnu}
+	\caption{Scaling exponent, $\nu$ for different $p_T$ bins .}
+	\label{tab:valnu}
 \end{table}
 \begin{figure}
 	\centering
@@ -510,11 +535,9 @@ closure so that a higher $M$ region can be used for the analysis.
 		\hline
 		min $\#$ of TPC crossed rows & 80                                                                                       & 100                        \\
 		\hline
-		DCA$z$                       & 3.2 cm (FB 768)                                                                          & 1 cm (FB 128)              \\
-		\hline
 		B-field polarity             & both                                                                                     & positive, negative         \\
 		\hline
-		shared cluster fraction      & \begin{tabular}{@{}c@{}}sharedcls/ncls $<$ 0.3 \\ sharedcls/ncrows $<$ 0.25\end{tabular} & sharedcls/ncls $<$ 0.3     \\
+		shared cluster fraction      & \begin{tabular}{@{}c@{}}sharedcls/ncls $<$ 0.3 \\ sharedcls/ncrows $<$ 0.25\end{tabular} &  \begin{tabular}{@{}c@{}}sharedcls/ncls $<$ 0.3 \\ sharedcls/ncrows $<$ 0.3\end{tabular}    \\
 		\hline
 		findable cluster fraction    & ncrows/findablecls $>$ 0.85                                                              & ncrows/findablecls $>$ 0.9 \\
 		\hline
