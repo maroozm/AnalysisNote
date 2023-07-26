@@ -153,16 +153,16 @@ information is listed below:
 
 \begin{table}[h]
 	\centering
-	\begin{tabular}{|c|c|c|c|}
+	\begin{tabular}{|c|c|c|c|c|}
 		\hline
-		\textbf{Period} & \textbf{Pass} & \textbf{AOD} & \textbf{Anchored MC} \\
+		\textbf{Period} & \textbf{Pass} & \textbf{AOD} & \textbf{Anchored MC}  & \textbf{Generated Level MC}  \\
 		\hline
 		\hline
-		LHC15o          & pass2         & AOD252       & LHC20eja HIJING      \\
+		LHC15o          & pass2         & AOD252       & LHC20eja HIJING     & EPOSLHC\_GEN\_LHC22d1d2 \\
 		\hline
-		LHC18q          & pass3         & AOD243       & LHC20e3a HIJING      \\
+		LHC18q          & pass3         & AOD243       & LHC20e3a HIJING     & EPOSLHC\_GEN\_LHC22d1c2 \\
 		\hline
-		LHC18r          & pass3         & AOD243       & LHC20e3a HIJING      \\
+		LHC18r          & pass3         & AOD243       & LHC20e3a HIJING     & EPOSLHC\_GEN\_LHC22d1c2 \\
 		\hline
 	\end{tabular}
 	\caption{Data sets.}\label{tab:runs}
@@ -267,20 +267,30 @@ hybrid tracks and 512, global constrained hybrid tracks). This involves:
 \end{itemize}
 Additionally, the following shared TPC clusters fraction and TPC findable clusters fraction cuts are used:
 \begin{itemize}
-	\item sharedcls/ncls $<$ 0.3.
-	\item sharedcls/ncrows $<$ 0.25
-	\item ncrows/findablecls $>$ 0.85
+	\item sharedcls/ncls $<$ 0.4.
+	\item sharedcls/ncrows $<$ Mean value of the sharedcls/ncrows vs p$_{T}$ distribution + 2.5\% \ref{fig:sharedclsvspt}. 
+	\item ncrows/findablecls $>$ 0.8
 \end{itemize}
 where, $sharedcls$ is the number of shared TPC clusters, $ncls$ is the number of TPC clusters, $ncrows$ is the number of crossed TPC rows, and $findablecls$ is the number of findable TPC clusters.
 \begin{figure}
 	\centering
 	\begin{tabular}{cc}
-		\includegraphics[width=0.45\textwidth]{./figures/merged/sharedclsfradata.png} &
-		\includegraphics[width=0.45\textwidth]{./figures/merged/findableclsfradata.png}     \\
+		\includegraphics[width=0.45\textwidth]{./figures/sharedclsfraction.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/findableclsfraction.png}     \\
 		(a)                                                                           & (b) \\
 	\end{tabular}
 	\caption{Shared TPC clusters fraction (a) and TPC findable clusters fraction (b) distributions for data.}
 	\label{fig:sharedclsfrac}
+\end{figure}
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.4\textwidth]{./figures/sharedclustersvspt.png} &
+		\includegraphics[width=0.5\textwidth]{./figures/profileVals.png}     \\
+		(a)                                                                           & (b) \\
+	\end{tabular}
+	\caption{Shared TPC clusters fraction / TPC crossed crows vs pt (a) with mean values + different percentages (b) with mean values + 2.5\%. }
+	\label{fig:sharedclsvspt}
 \end{figure}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \par
@@ -291,12 +301,12 @@ the data comparing multiplcity in $0.4 < p_T < 0.6$ GeV/c in Run2 and Run1.
 \begin{figure}
 	\centering
 	\begin{tabular}{cc}
-		\includegraphics[width=0.47\textwidth]{./figures/multicompbin1.png} &
-		\includegraphics[width=0.45\textwidth]{./figures/multicompbin2.png}     \\
-		(a)                                                                           & (b) \\
+		\includegraphics[width=0.45\textwidth]{./figures/multicompbin1wcuts.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/multicompbin2wcuts.png}       \\
+		(a)                                                                 & (b) \\
 	\end{tabular}
-	\caption{Multiplicity distribution for data comparing multiplcity in (a) $0.4 <
-	p_T < 0.6$ GeV/c (b) $0.4 < p_T < 1.0$ GeV/c in Run2 and Run1 datasets.}
+	\caption{Multiplicity distribution comparing multiplicity within acceptance for (a) $0.4 <
+			p_T < 0.6$ GeV/c (b) $0.4 < p_T < 1.0$ GeV/c of Pb-Pb Run1, Run2 and Xe-Xe datasets.}
 	\label{fig:multicomp}
 \end{figure}
 
@@ -376,12 +386,22 @@ sharedcls/ncls $<$ 0.3, sharedcls/ncrows $<$ 0.25 and ncrows/findablecls $>$
 percentages are shown. All these checks were also varied but not included in
 the figure to avoid cluttering. It can be easily seen that the red ($TPCcls$)
 and black (without any cuts) markers are falling within the 1\% non-closure
-range. Hence, the cuts in Section~\ref{sec:sharedfindable} are used as default
+range. The cuts in Section~\ref{sec:sharedfindable} seem to be the most optimal for closure. Further, a dependence of the closure on the $p_T$ was also studied. Figure\ref{fig:sharedclsvspt} shows the dependence of the number of TPC clusters over number of TPC crossed rows on $p_T$ for data. Profile of this plot is taken to get the optimal cut for each $\Delta p_T = 0.1$ GeV/c bin. The optimal cut is the one which gives the best closure for all the $p_T$ bins. Figure\ref{fig:sharedclsvspt} shows the cut values used  as default
 in this analysis and thus, they were mentioned in the previous
-section~\ref{sec:trackselection}. Figure \ref{fig:closurefinal} shows the final
+section~\ref{sec:trackselection}.It can be seen for example in Figure \ref{fig:closureMesut} why these values are chosen as default for the analysis. Figure \ref{fig:closurefinal} shows the final
 MonteCarlo closure for two different $p_T$ bins with the reconstructed and
 generated results. Figure \ref{fig:closurefinal2} shows the same for the other
-$p_T$ bins as well.
+orders of $F_q(M)$ as well.
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/comparisonbin1.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/comparisonbin2.png}       \\
+		(a)                                                                         & (b) \\
+	\end{tabular}
+	\caption{MonteCarlo closure comaprison using different mean values from \ref{fig:sharedclsvspt} for (a)$ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
+	\label{fig:closureMesut}
+\end{figure}
 
 \begin{figure}
 	\centering
@@ -390,14 +410,18 @@ $p_T$ bins as well.
 		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratio41.png}       \\
 		(a)                                                                         & (b) \\
 	\end{tabular}
-	\caption{Final MonteCarlo closure for (a)$ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
+	\caption{Final MonteCarlo closure for (a) $ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
 	\label{fig:closurefinal}
 \end{figure}
 
 \begin{figure}
 	\centering
-	\includegraphics[width=0.6\columnwidth]{./figures/merged/hijing/closurecomp.png}
-	\caption{Figure showing the final MonteCarlo closure for different $p_T$ bins with the shaded region showing the 1\% non-closure.}
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratioOrder46.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratioOrder41.png}       \\
+		(a)                                                                         & (b) \\
+	\end{tabular}
+	\caption{Figure showing the final MonteCarlo closure for different orders of $F_q(M)$ with the shaded region showing the 1\% non-closure (a) $ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
 	\label{fig:closurefinal2}
 \end{figure}
 
@@ -426,18 +450,18 @@ $p_T$ bins as well.
 \section{Observations and results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 Using the points within the closure acceptance, the value of $\nu$ is
-calculated for $ 0.4 \leq p_T \leq 1.0$. The results are
-shown in Figure \ref{fig:results41}. The value of the scaling exponent, $\nu$ are given in Table
-\ref{tab:valnu} for other $p_T$ bins as well. 
-Comparison of the results with the HIJING is shown in Figure \ref{fig:mscalingcomp}
-\ref{fig:datavsmc} for $ 0.4 \leq p_T \leq 1.0$. The results are also compared to 2.76 TeV
+calculated for $ 0.4 \leq p_T \leq 1.0$. The results are shown in Figure
+\ref{fig:results41}. The value of the scaling exponent, $\nu$ are given in
+Table \ref{tab:valnu} for other $p_T$ bins as well. Comparison of the results
+with the HIJING is shown in Figure \ref{fig:mscalingcomp} \ref{fig:datavsmc}
+for $ 0.4 \leq p_T \leq 1.0$. The results are also compared to 2.76 TeV
 \begin{figure}
 	\centering
 	\begin{tabular}{ccc}
 		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/mscaling.png} &
 		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/fscaling.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/nu.png}             \\
-		(a)                                                                   & (b) & (c) \\
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/nu.png}                   \\
+		(a)                                                                             & (b) & (c) \\
 	\end{tabular}
 	\caption{(a) $\ln F_q(M)$ vs $\ln(M)$, (b) $\ln F_2(M)$ vs $\ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ . }
 	\label{fig:results41}
@@ -446,10 +470,22 @@ Comparison of the results with the HIJING is shown in Figure \ref{fig:mscalingco
 \begin{figure}
 	\centering
 	\begin{tabular}{ccc}
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dq.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin1/mscaling.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin1/fscaling.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin1/nu.png}                   \\
+		(a)                                                                             & (b) & (c) \\
+	\end{tabular}
+	\caption{(a) $\ln F_q(M)$ vs $\ln(M)$, (b) $\ln F_2(M)$ vs $\ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 0.6$ . }
+	\label{fig:results46}
+\end{figure}
+
+\begin{figure}
+	\centering
+	\begin{tabular}{ccc}
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dq.png}    &
 		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dqval.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/lambda.png}             \\
-		(a)                                                                   & (b) & (c) \\
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/lambda.png}            \\
+		(a)                                                                          & (b) & (c) \\
 	\end{tabular}
 	\caption{(a) Fitting to get value of $\phi_q$, and (b) Fractal dimension $D_q$ vs $q$, and (c) $\lambda_q$ vs $q$ for $ 0.4 \leq p_T \leq 1.0$ . }
 	\label{fig:results41frac}
@@ -463,48 +499,43 @@ Comparison of the results with the HIJING is shown in Figure \ref{fig:mscalingco
 \end{figure}
 
 \iffalse
-\begin{figure}
-	\centering
-	\begin{tabular}{ccc}
-		\includegraphics[width=0.31\textwidth]{./figures/15o/ms1per41768.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/15o/fs1per41768.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/15o/nu1per41768.png}             \\
-		(a)                                                                   & (b) & (c) \\
-	\end{tabular}
-	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 1\% acceptance. }
-	\label{fig:results1per}
-\end{figure}
+	\begin{figure}
+		\centering
+		\begin{tabular}{ccc}
+			\includegraphics[width=0.31\textwidth]{./figures/15o/ms1per41768.png} &
+			\includegraphics[width=0.31\textwidth]{./figures/15o/fs1per41768.png} &
+			\includegraphics[width=0.31\textwidth]{./figures/15o/nu1per41768.png}             \\
+			(a)                                                                   & (b) & (c) \\
+		\end{tabular}
+		\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 1\% acceptance. }
+		\label{fig:results1per}
+	\end{figure}
 
-
-
-\begin{figure}
-	\centering
-	\begin{tabular}{ccc}
-		\includegraphics[width=0.31\textwidth]{./figures/15o/msp5per41768.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/15o/fsp5per41768.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/15o/nup5per41768.png}             \\
-		(a)                                                                    & (b) & (c) \\
-	\end{tabular}
-	\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 0.5\% acceptance. }
-	\label{fig:resultsp5per}
-\end{figure}
+	\begin{figure}
+		\centering
+		\begin{tabular}{ccc}
+			\includegraphics[width=0.31\textwidth]{./figures/15o/msp5per41768.png} &
+			\includegraphics[width=0.31\textwidth]{./figures/15o/fsp5per41768.png} &
+			\includegraphics[width=0.31\textwidth]{./figures/15o/nup5per41768.png}             \\
+			(a)                                                                    & (b) & (c) \\
+		\end{tabular}
+		\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 0.5\% acceptance. }
+		\label{fig:resultsp5per}
+	\end{figure}
 
 \fi
-
 
 \begin{table}[h]
 	\centering
 	\begin{tabular}{|c|c|c|c|}
 		\hline
 		\hline
-		\textbf{Value}  & \textbf{$p_T$} \\
+		\textbf{Value}  & \textbf{$p_T$}          \\
 		\hline
 		\hline
-		1.48 $\pm$ 0.01 & 0.4 $\leq p_T \leq$ 1.0 \\
+		1.48 $\pm$ 0.009 & 0.4 $\leq p_T \leq$ 1.0 \\
 		\hline
-		1.39 $\pm$ 0.02 & 0.4 $\leq p_T \leq$ 0.6 \\
-		\hline
-		1.46 $\pm$ 0.03 & 0.6 $\leq p_T \leq$ 1.0 \\
+		1.42 $\pm$ 0.01 & 0.4 $\leq p_T \leq$ 0.6 \\
 		\hline
 	\end{tabular}
 	\caption{Scaling exponent, $\nu$ for different $p_T$ bins .}
@@ -519,33 +550,31 @@ Comparison of the results with the HIJING is shown in Figure \ref{fig:mscalingco
 
 
 %%%%%%%%%%%  subection %%%%%%%%%%%
-%section{Systematics}
+\subsection{Systematics}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Work in progress ... \ref{tab:systematics} shows the systematic variations used.
 % create 3 x 6 table
 \begin{table}
 	\centering
 	\begin{tabular}{ |c|c|c|}
 		\hline
-		Systematic observable        & Standard                                                                                 & Variation                  \\
+		Systematic observable        & Standard                                                                                 & Variation                                                                               \\
 		\hline
 		\hline
-		event vertex $z$             & 10 cm                                                                                    & 7 cm                       \\
+		event vertex $z$             & 10 cm                                                                                    & 7 cm                                                                                    \\
 		\hline
-		filterbit                    & 768                                                                                      & 128                        \\
+		filterbit                    & 768                                                                                      & 128                                                                                     \\
 		\hline
-		min $\#$ of TPC crossed rows & 80                                                                                       & 100                        \\
+		min $\#$ of TPC crossed rows & 80                                                                                       & 100                                                                                     \\
 		\hline
-		B-field polarity             & both                                                                                     & positive, negative         \\
+		B-field polarity             & both                                                                                     & positive, negative                                                                      \\
 		\hline
-		shared cluster fraction      & \begin{tabular}{@{}c@{}}sharedcls/ncls $<$ 0.3 \\ sharedcls/ncrows $<$ 0.25\end{tabular} &  \begin{tabular}{@{}c@{}}sharedcls/ncls $<$ 0.3 \\ sharedcls/ncrows $<$ 0.3\end{tabular}    \\
-		\hline
-		findable cluster fraction    & ncrows/findablecls $>$ 0.85                                                              & ncrows/findablecls $>$ 0.9 \\
+		min $\#$ of TPC clusters	   &  70                                                                                   & $<$ 80                                                                               \\
 		\hline
 	\end{tabular}
 	\caption{Table showing the Systematic Variation cuts.}
 	\label{tab:systematics}
 \end{table}
-
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Summary and discussion}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
