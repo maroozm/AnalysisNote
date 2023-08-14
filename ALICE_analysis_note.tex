@@ -481,13 +481,13 @@ Systematical uncertainties are calculated by varying the default cuts and parame
 M-scaling is shown in Figure \ref{fig:results41}(a) and F-scaling which is independent of the former is shown in Figure \ref{fig:results41}(b). 
 Using the data points within the acceptance, the value of $\nu$ is
 calculated for $ 0.4 \leq p_T \leq 1.0$ shown in \ref{fig:results41}(c). The value of the scaling exponent, $\nu$ are given in
-Table \ref{tab:valnu} for other $p_T$ bins as well. Comparison of the results
+Figure \ref{fig:valnu}. It shows how the values are consistent between the two energies with systematic errors. Comparison of the results
 with the HIJING is shown in Figure \ref{fig:datavsmc}
-for $ 0.4 \leq p_T \leq 1.0$. Variation of $\nu$ with centrality is shown in Figure \ref{fig:nuvscent}.
+for $ 0.4 \leq p_T \leq 1.0$. Variation of $\nu$ with centrality is shown in Figure \ref{fig:nuvscent}. $D_q$ and $\lambda_q$ are shown in \ref{fig:fractalres}. A weak dependence on $q$ for both the observables can be seen. 
 \begin{figure}
 	\centering
 	\begin{tabular}{ccc}
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/mscaling.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/mscalingwithsys.pdf} &
 		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/fscaling.png} &
 		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/nu.png}                   \\
 		(a)                                                                             & (b) & (c) \\
@@ -555,7 +555,7 @@ for $ 0.4 \leq p_T \leq 1.0$. Variation of $\nu$ with centrality is shown in Fig
 \fi
 \subsection{Comparison with 2.76 TeV}
 \label{sec:comp}
-The results obtained for 5.02 TeV are compared with the results obtained for 2.76 TeV in this section. The comparison is done for the $p_T$ range $0.4 \leq p_T \leq 1.0$ in \ref{fig:mscalingcomp}. The large difference is observed in the $ln F_q(M)$ vs $ln(M)$ plot. The difference is due to the fact that the multiplicities are different for the two energies. This will be discussed here and was shown in PF presentation. Figure \ref*{fig:avbincon} shows the average bin content comparison for 2.76 TeV, 5.02 TeV (also Xe-Xe). It also shows how the difference between the two energies arises when we move to smaller and smaller $M$ bins. Couple of $p_T$ ranges were chosen to check the difference between the two energies, and the difference is consistent across all the $p_T$ bins. Figure \ref{fig:comp1} shows the same M-scaling difference for $ 0.8 \leq p_T \leq 1.2$ and the multiplicity distributions for the same $p_T$ range. The multiplicity distributions are different for the two energies. Further, another $p_T$ range is chosen such that the multiplcity difference between the two energies is minimum. Figure \ref{fig:comp2}(a) shows the multiplicity distributions for one such bin $0.83 \leq p_T \leq 1.17$, where the mean multiplcity is similar for both the energies. The shift in the data points on M-scaling plot can now be seen towards 2.76 TeV \ref{fig:comp2}(b). This gives us an insight into the multiplicity effect on the observable.
+The results obtained for 5.02 TeV are compared with the results obtained for 2.76 TeV in this section. The comparison is done for the $p_T$ range $0.4 \leq p_T \leq 1.0$ in \ref{fig:mscalingcomp}. The large difference is observed in the $ln F_q(M)$ vs $ln(M)$ plot. The difference is due to the fact that the multiplicities are different for the two energies. This will be discussed here and was shown in PF presentation. Figure \ref*{fig:avbincon} shows the average bin content comparison for 2.76 TeV, 5.02 TeV (also Xe-Xe). It also shows how the difference between the two energies arises when we move to smaller and smaller $M$ bins. Couple of $p_T$ ranges were chosen to check the difference between the two energies, and the difference is consistent across all the $p_T$ bins. Figure \ref{fig:comp1} shows the same M-scaling difference for $ 0.8 \leq p_T \leq 1.2$ and the multiplicity distributions for the same $p_T$ range. The multiplicity distributions are different for the two energies. Further, another $p_T$ range is chosen such that the multiplcity difference between the two energies is minimum. Figure \ref{fig:comp2}(a) shows the multiplicity distributions for one such bi6n $0.83 \leq p_T \leq 1.17$, where the mean multiplcity is similar for both the energies. The shift in the data points on M-scaling plot can now be seen towards 2.76 TeV \ref{fig:comp2}(b). This gives us an insight into the multiplicity effect on the observable.
 
  \begin{figure}
 	\centering
@@ -589,29 +589,23 @@ The results obtained for 5.02 TeV are compared with the results obtained for 2.7
 	\caption{(a) Multiplicity distributions for $ 0.8 \leq p_T \leq 1.2$, $ 0.83 \leq p_T \leq 1.17$ and (b) M-scaling comaprison for 5.02 TeV and 2.76 TeV.}
 	\label{fig:comp2}
 \end{figure}
-\begin{table}[h]
-	\centering
-	\begin{tabular}{|c|c|c|c|}
-		\hline
-		\hline
-		\textbf{Value}  & \textbf{$p_T$}          \\
-		\hline
-		\hline
-		1.48 $\pm$ 0.009 & 0.4 $\leq p_T \leq$ 1.0 \\
-		\hline
-		1.42 $\pm$ 0.01 & 0.4 $\leq p_T \leq$ 0.6 \\
-		\hline
-	\end{tabular}
-	\caption{Scaling exponent, $\nu$ for different $p_T$ bins .}
-	\label{tab:valnu}
-\end{table}
+
 \begin{figure}
 	\centering
 	\includegraphics[width=0.8\columnwidth]{./figures/hijcomp.png}
 	\caption{Comparison of data with HIJING  and EPOSLHC for $ 0.4 \leq p_T \leq 1.0$, different orders ($q$) of NFM.}
 	\label{fig:datavsmc}
 \end{figure}
-
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/nuvspt.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/nuvspt1.png}       \\
+		(a)                                                                         & (b) \\
+	\end{tabular}
+	\caption{(a) Scaling exponent, $\nu$ for $ 0.4 \leq p_T \leq 0.6$, $ 0.6 \leq p_T \leq 0.8$ and (b)$ 0.4 \leq p_T \leq 1.0$, $ 0.4 \leq p_T \leq 1.0$ and their comparison with 2.76 TeV values.}
+	\label{fig:valnu}
+\end{figure}
 \begin{figure}
 	\centering
 	\includegraphics[width=0.6\columnwidth]{./figures/nuvscent.png}
@@ -619,12 +613,22 @@ The results obtained for 5.02 TeV are compared with the results obtained for 2.7
 	\label{fig:nuvscent}
 \end{figure}
 
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/dqwithxe.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/lambdacompwxe.png}       \\
+		(a)                                                                         & (b) \\
+	\end{tabular}
+	\caption{(a) $D_q$ and (b) $\lambda_q$ for $ 0.4 \leq p_T \leq 1.0$ for 5.02 TeV and comparison with 2.76 TeV, HIJING, EPOS-LHC, Xe-Xe.}
+	\label{fig:fractalres}
+\end{figure}
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Summary and discussion}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 The study reports the results for intermittency analysis of charged particles
 in Pb-Pb collisions at 5.02 TeV for various $p_T$ bin widths at 0-5\%
-centrality and midrapidity $|\eta| < 0.8$. It reports the scaling exponent for different $p_T$ bins and centrality ranges. The results are compared with the results from 2.76 TeV and HIJING and EPOSLHC models. A scaling behavior in ALICE data can be seen, which is not explained by the models (HIJING, EPOS-LHC). This scaling behavior is also seen in the 2.76 TeV data. The scaling exponent is found to be independent of centrality within the systematic errors. 
+centrality and midrapidity $|\eta| < 0.8$. It reports the scaling exponent for different $p_T$ bins and centrality ranges. The results are compared with the results from 2.76 TeV and HIJING and EPOSLHC models. A scaling behavior in ALICE data can be seen, which is not explained by the models (HIJING, EPOS-LHC). This scaling behavior is also seen in the 2.76 TeV data. The scaling exponent is found to be independent of centrality within the systematic errors. The results for fractal dimensions are also reported and compared with 2.76 TeV. The results show the monofractal behavior in both the energies.
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{ Links of the PAG presentations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -633,10 +637,10 @@ centrality and midrapidity $|\eta| < 0.8$. It reports the scaling exponent for d
 	\item {27/07/2023} \href{https://indico.cern.ch/event/1307933/}{https://indico.cern.ch/event/1307933/}
 	\item {04/07/2023} \href{https://indico.cern.ch/event/1299305/}{https://indico.cern.ch/event/1299305/}
 	\item {29/06/2023} \href{https://indico.cern.ch/event/1300098/}{https://indico.cern.ch/event/1300098/}
-	\item [28/04/2022] \href{https://indico.cern.ch/event/1115817/}{https://indico.cern.ch/event/1115817/}
-	\item [18/08/2022] \href{https://indico.cern.ch/event/1183646/}{https://indico.cern.ch/event/1183646/}
-	\item [02/03/2023] \href{https://indico.cern.ch/event/1260649/}{https://indico.cern.ch/event/1260649/}
-	\item [16/03/2023] \href{https://indico.cern.ch/event/1260655/}{https://indico.cern.ch/event/1260655/}
+	\item {28/04/2022} \href{https://indico.cern.ch/event/1115817/}{https://indico.cern.ch/event/1115817/}
+	\item {18/08/2022} \href{https://indico.cern.ch/event/1183646/}{https://indico.cern.ch/event/1183646/}
+	\item {02/03/2023} \href{https://indico.cern.ch/event/1260649/}{https://indico.cern.ch/event/1260649/}
+	\item {16/03/2023} \href{https://indico.cern.ch/event/1260655/}{https://indico.cern.ch/event/1260655/}
 \end{itemize}
 \bibliographystyle{unsrt}
 \bibliography{ALICE_analysis_note.bib}
