@@ -128,10 +128,10 @@ parameters~\cite{Sarkisian:1993pi,1993PhLB..318..568S}. Intermittency index,
 $\phi_q$ is related to the fractal dimension, $D_q$ as: Intermittency index,
 $\phi_q$ is related to the fractal dimension, $D_q$ as:
 \begin{equation}
-	D_q = 1 - \frac{\phi_q}{q-1}
+	D_q = 2 - \frac{\phi_q}{q-1}
 	\label{eq:fractal}
 \end{equation}
-The generalized fractal (Renyi) dimensions, $D_q$ are independent of $q$ for a mono-fractal system. Following this definition in~\cite{Bialas:1990vh}, a coefficient $\lambda_q$ was discussed in the context of different phases of multiparticle systems. $\lambda_q$ is defined as:
+where, $2$ is because we have two dimensions $\eta, \phi$. The generalized fractal (Renyi) dimensions, $D_q$ are independent of $q$ for a mono-fractal system. Following this definition in~\cite{Bialas:1990vh}, a coefficient $\lambda_q$ was discussed in the context of different phases of multiparticle systems. $\lambda_q$ is defined as:
 \begin{equation}
 	\lambda_q = \frac{\phi_q + 1}{q}
 	\label{eq:lambda}
@@ -155,14 +155,14 @@ information is listed below:
 	\centering
 	\begin{tabular}{|c|c|c|c|c|}
 		\hline
-		\textbf{Period} & \textbf{Pass} & \textbf{AOD} & \textbf{Anchored MC}  & \textbf{Generated Level MC}  \\
+		\textbf{Period} & \textbf{Pass} & \textbf{AOD} & \textbf{Anchored MC} & \textbf{Generated Level MC} \\
 		\hline
 		\hline
-		LHC15o          & pass2         & AOD252       & LHC20eja HIJING     & EPOSLHC\_GEN\_LHC22d1d2 \\
+		LHC15o          & pass2         & AOD252       & LHC20eja HIJING      & EPOSLHC\_GEN\_LHC22d1d2     \\
 		\hline
-		LHC18q          & pass3         & AOD243       & LHC20e3a HIJING     & EPOSLHC\_GEN\_LHC22d1c2 \\
+		LHC18q          & pass3         & AOD243       & LHC20e3a HIJING      & EPOSLHC\_GEN\_LHC22d1c2     \\
 		\hline
-		LHC18r          & pass3         & AOD243       & LHC20e3a HIJING     & EPOSLHC\_GEN\_LHC22d1c2 \\
+		LHC18r          & pass3         & AOD243       & LHC20e3a HIJING      & EPOSLHC\_GEN\_LHC22d1c2     \\
 		\hline
 	\end{tabular}
 	\caption{Data sets.}\label{tab:runs}
@@ -268,7 +268,7 @@ hybrid tracks and 512, global constrained hybrid tracks). This involves:
 Additionally, the following shared TPC clusters fraction and TPC findable clusters fraction cuts are used:
 \begin{itemize}
 	\item sharedcls/ncls $<$ 0.4.
-	\item sharedcls/ncrows $<$ Mean value of the sharedcls/ncrows vs p$_{T}$ distribution + 2.5\% \ref{fig:sharedclsvspt}. 
+	\item sharedcls/ncrows $<$ Mean value of the sharedcls/ncrows vs p$_{T}$ distribution + 2.5\% \ref{fig:sharedclsvspt}.
 	\item ncrows/findablecls $>$ 0.8
 \end{itemize}
 where, $sharedcls$ is the number of shared TPC clusters, $ncls$ is the number of TPC clusters, $ncrows$ is the number of crossed TPC rows, and $findablecls$ is the number of findable TPC clusters.
@@ -277,7 +277,7 @@ where, $sharedcls$ is the number of shared TPC clusters, $ncls$ is the number of
 	\begin{tabular}{cc}
 		\includegraphics[width=0.45\textwidth]{./figures/sharedclsfraction.png} &
 		\includegraphics[width=0.45\textwidth]{./figures/findableclsfraction.png}     \\
-		(a)                                                                           & (b) \\
+		(a)                                                                     & (b) \\
 	\end{tabular}
 	\caption{Shared TPC clusters fraction (a) and TPC findable clusters fraction (b) distributions for data.}
 	\label{fig:sharedclsfrac}
@@ -286,8 +286,8 @@ where, $sharedcls$ is the number of shared TPC clusters, $ncls$ is the number of
 	\centering
 	\begin{tabular}{cc}
 		\includegraphics[width=0.4\textwidth]{./figures/sharedclustersvspt.png} &
-		\includegraphics[width=0.5\textwidth]{./figures/profileVals.png}     \\
-		(a)                                                                           & (b) \\
+		\includegraphics[width=0.5\textwidth]{./figures/profileVals.png}              \\
+		(a)                                                                     & (b) \\
 	\end{tabular}
 	\caption{Shared TPC clusters fraction / TPC crossed crows vs pt (a) with mean values + different percentages (b) with mean values + 2.5\%. }
 	\label{fig:sharedclsvspt}
@@ -296,17 +296,17 @@ where, $sharedcls$ is the number of shared TPC clusters, $ncls$ is the number of
 \par
 Previous study has been done by ALICE Collaboration, for Pb-Pb at \sqroot =
 2.76 TeV. Figure \ref{fig:multicomp} shows the multiplicity distribution for
-the data comparing multiplcity in $0.4 < p_T < 0.6$ GeV/c in Run2 and Run1.
+the data comparing multiplcity in $0.4 < \piteem < 0.6$ GeV/c in Run2 and Run1.
 
 \begin{figure}
 	\centering
 	\begin{tabular}{cc}
 		\includegraphics[width=0.45\textwidth]{./figures/multicompbin1wcuts.png} &
 		\includegraphics[width=0.45\textwidth]{./figures/multicompbin2wcuts.png}       \\
-		(a)                                                                 & (b) \\
+		(a)                                                                      & (b) \\
 	\end{tabular}
 	\caption{Multiplicity distribution comparing multiplicity within acceptance for (a) $0.4 <
-			p_T < 0.6$ GeV/c (b) $0.4 < p_T < 1.0$ GeV/c of Pb-Pb Run1, Run2 and Xe-Xe datasets.}
+			\piteem < 0.6$ GeV/c (b) $0.4 < \piteem < 1.0$ GeV/c of Pb-Pb Run1, Run2 and Xe-Xe datasets.}
 	\label{fig:multicomp}
 \end{figure}
 
@@ -372,13 +372,13 @@ crossed TPC rows was also used.
 		\includegraphics[width=0.45\textwidth]{./figures/clourecomparisonbin2.png}        \\
 		(a)                                                                         & (b) \\
 	\end{tabular}
-	\caption{MonteCarlo closure checks for (a)$ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$. TPCcls are the cuts described in Section \ref{sec:sharedfindable}, F$_{share}$ is described in Section \ref{sec:sharedfraction}, and TwoTrack is described in Section \ref{sec:twotrack}.}
+	\caption{MonteCarlo closure checks for (a)$ 0.4 \leq \piteem \leq 0.6$ (b) $ 0.4 \leq \piteem \leq 1.0$. TPCcls are the cuts described in Section \ref{sec:sharedfindable}, F$_{share}$ is described in Section \ref{sec:sharedfraction}, and TwoTrack is described in Section \ref{sec:twotrack}.}
 	\label{fig:mcclosurechecks}
 \end{figure}
 \par
 Figure \ref{fig:mcclosurechecks} shows the above mentioned closure checks for
-two different $p_T$ bins widely studied at 2.76 TeV. The checks were also
-studied for other $p_T$ bins. \emph{TwoTrack} (Section~\ref{sec:twotrack}) cuts
+two different \pitee bins widely studied at 2.76 TeV. The checks were also
+studied for other \pitee bins. \emph{TwoTrack} (Section~\ref{sec:twotrack}) cuts
 used in the figure are: $\Delta \eta < 0.012$ and $\Delta \Phi^* < 0.007$.
 \emph{TPCcls} (Section~\ref{sec:sharedfindable}) cuts used in the figure are:
 sharedcls/ncls $<$ 0.3, sharedcls/ncrows $<$ 0.25 and ncrows/findablecls $>$
@@ -386,10 +386,10 @@ sharedcls/ncls $<$ 0.3, sharedcls/ncrows $<$ 0.25 and ncrows/findablecls $>$
 percentages are shown. All these checks were also varied but not included in
 the figure to avoid cluttering. It can be easily seen that the red ($TPCcls$)
 and black (without any cuts) markers are falling within the 1\% non-closure
-range. The cuts in Section~\ref{sec:sharedfindable} seem to be the most optimal for closure. Further, a dependence of the closure on the $p_T$ was also studied. Figure\ref{fig:sharedclsvspt} shows the dependence of the number of TPC clusters over number of TPC crossed rows on $p_T$ for data. Profile of this plot is taken to get the optimal cut for each $\Delta p_T = 0.1$ GeV/c bin. The optimal cut is the one which gives the best closure for all the $p_T$ bins. Figure\ref{fig:sharedclsvspt} shows the cut values used  as default
+range. The cuts in Section~\ref{sec:sharedfindable} seem to be the most optimal for closure. Further, a dependence of the closure on the \pitee was also studied. Figure\ref{fig:sharedclsvspt} shows the dependence of the number of TPC clusters over number of TPC crossed rows on \pitee for data. Profile of this plot is taken to get the optimal cut for each $\Delta \piteem = 0.1$ GeV/c bin. The optimal cut is the one which gives the best closure for all the \pitee bins. Figure\ref{fig:sharedclsvspt} shows the cut values used  as default
 in this analysis and thus, they were mentioned in the previous
 section~\ref{sec:trackselection}.It can be seen for example in Figure \ref{fig:closureMesut} why these values are chosen as default for the analysis. Figure \ref{fig:closurefinal} shows the final
-MonteCarlo closure for two different $p_T$ bins with the reconstructed and
+MonteCarlo closure for two different \pitee bins with the reconstructed and
 generated results. Figure \ref{fig:closurefinal2} shows the same for the other
 orders of $F_q(M)$ as well.
 \begin{figure}
@@ -397,9 +397,9 @@ orders of $F_q(M)$ as well.
 	\begin{tabular}{cc}
 		\includegraphics[width=0.45\textwidth]{./figures/comparisonbin1.png} &
 		\includegraphics[width=0.45\textwidth]{./figures/comparisonbin2.png}       \\
-		(a)                                                                         & (b) \\
+		(a)                                                                  & (b) \\
 	\end{tabular}
-	\caption{MonteCarlo closure comaprison using different mean values from \ref{fig:sharedclsvspt} for (a)$ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
+	\caption{MonteCarlo closure comaprison using different mean values from \ref{fig:sharedclsvspt} for (a)$ 0.4 \leq \piteem \leq 0.6$ (b) $ 0.4 \leq \piteem \leq 1.0$.}
 	\label{fig:closureMesut}
 \end{figure}
 
@@ -410,7 +410,7 @@ orders of $F_q(M)$ as well.
 		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratio41.png}       \\
 		(a)                                                                         & (b) \\
 	\end{tabular}
-	\caption{Final MonteCarlo closure for (a) $ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
+	\caption{Final MonteCarlo closure for (a) $ 0.4 \leq \piteem \leq 0.6$ (b) $ 0.4 \leq \piteem \leq 1.0$.}
 	\label{fig:closurefinal}
 \end{figure}
 
@@ -419,14 +419,14 @@ orders of $F_q(M)$ as well.
 	\begin{tabular}{cc}
 		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratioOrder46.png} &
 		\includegraphics[width=0.45\textwidth]{./figures/merged/hijing/ratioOrder41.png}       \\
-		(a)                                                                         & (b) \\
+		(a)                                                                              & (b) \\
 	\end{tabular}
-	\caption{Figure showing the final MonteCarlo closure for different orders of $F_q(M)$ with the shaded region showing the 1\% non-closure (a) $ 0.4 \leq p_T \leq 0.6$ (b) $ 0.4 \leq p_T \leq 1.0$.}
+	\caption{Figure showing the final MonteCarlo closure for different orders of $F_q(M)$ with the shaded region showing the 1\% non-closure (a) $ 0.4 \leq \piteem \leq 0.6$ (b) $ 0.4 \leq \piteem \leq 1.0$.}
 	\label{fig:closurefinal2}
 \end{figure}
 
 \iffalse
-	Additionally, only those points will be used to calculate the value of $\nu$ which fall within the accepted closure. Figure \ref{fig:closureacc} shows the closure ranges of 2\%, 1\% and 0.5\% for $ 0.4 \leq p_T \leq 1.0$ and filterbit768.
+	Additionally, only those points will be used to calculate the value of $\nu$ which fall within the accepted closure. Figure \ref{fig:closureacc} shows the closure ranges of 2\%, 1\% and 0.5\% for $ 0.4 \leq \piteem \leq 1.0$ and filterbit768.
 	\begin{figure}
 		\centering
 		\begin{tabular}{cc}
@@ -434,14 +434,14 @@ orders of $F_q(M)$ as well.
 			\includegraphics[width=0.45\textwidth]{./figures/15o/ra41128.png}       \\
 			(a)                                                               & (b) \\
 		\end{tabular}
-		\caption{MonteCarlo closure test for Pb-Pb collisions at 5.02 TeV for filterbit (a)768 (b)128 for $ 0.4 \leq p_T \leq 1.0$. }
+		\caption{MonteCarlo closure test for Pb-Pb collisions at 5.02 TeV for filterbit (a)768 (b)128 for $ 0.4 \leq \piteem \leq 1.0$. }
 		\label{fig:mcclosure}
 	\end{figure}
 
 	\begin{figure}
 		\centering
 		\includegraphics[width=0.45\columnwidth]{./figures/15o/closure41768.png}
-		\caption{Closure acceptance ranges for filterbit 768 for $ 0.4 \leq p_T \leq 1.0$. }
+		\caption{Closure acceptance ranges for filterbit 768 for $ 0.4 \leq \piteem \leq 1.0$. }
 		\label{fig:closureacc}
 	\end{figure}
 \fi
@@ -457,18 +457,18 @@ Systematical uncertainties are calculated by varying the default cuts and parame
 	\centering
 	\begin{tabular}{ |c|c|c|}
 		\hline
-		Systematic observable        & Standard                                                                                 & Variation                                                                               \\
+		Systematic observable        & Standard & Variation          \\
 		\hline
 		\hline
-		event vertex $z$             & 10 cm                                                                                    & 7 cm                                                                                    \\
+		event vertex $z$             & 10 cm    & 7 cm               \\
 		\hline
-		filterbit                    & 768                                                                                      & 128                                                                                     \\
+		filterbit                    & 768      & 128                \\
 		\hline
-		min $\#$ of TPC crossed rows & 80                                                                                       & 100                                                                                     \\
+		min $\#$ of TPC crossed rows & 80       & 100                \\
 		\hline
-		B-field polarity             & both                                                                                     & positive, negative                                                                      \\
+		B-field polarity             & both     & positive, negative \\
 		\hline
-		min $\#$ of TPC clusters	   &  70                                                                                   & 80                                                                               \\
+		min $\#$ of TPC clusters     & 70       & 80                 \\
 		\hline
 	\end{tabular}
 	\caption{Table showing the Systematic Variation cuts.}
@@ -478,21 +478,21 @@ Systematical uncertainties are calculated by varying the default cuts and parame
 \section{Observations and results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%  subection %%%%%%%%%%%
-M-scaling is shown in Figure \ref{fig:results41}(a) and F-scaling which is independent of the former is shown in Figure \ref{fig:results41}(b). 
+M-scaling is shown in Figure \ref{fig:results41}(a) and F-scaling which is independent of the former is shown in Figure \ref{fig:results41}(b).
 Using the data points within the acceptance, the value of $\nu$ is
-calculated for $ 0.4 \leq p_T \leq 1.0$ shown in \ref{fig:results41}(c). The value of the scaling exponent, $\nu$ are given in
+calculated for $ 0.4 \leq \piteem \leq 1.0$ shown in \ref{fig:results41}(c). The value of the scaling exponent, $\nu$ are given in
 Figure \ref{fig:valnu}. It shows how the values are consistent between the two energies with systematic errors. Comparison of the results
 with the HIJING is shown in Figure \ref{fig:datavsmc}
-for $ 0.4 \leq p_T \leq 1.0$. Variation of $\nu$ with centrality is shown in Figure \ref{fig:nuvscent}. $D_q$ and $\lambda_q$ are shown in \ref{fig:fractalres}. A weak dependence on $q$ for both the observables can be seen. 
+for $ 0.4 \leq \piteem \leq 1.0$. Variation of $\nu$ with centrality is shown in Figure \ref{fig:nuvscent}. $D_q$ and $\lambda_q$ are shown in \ref{fig:fractalres}. A weak dependence on $q$ for both the observables can be seen.
 \begin{figure}
 	\centering
 	\begin{tabular}{ccc}
-		\includegraphics[width=0.31\textwidth]{./figures/mscalingwithsys.pdf} &
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/fscaling.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/nu.png}                   \\
-		(a)                                                                             & (b) & (c) \\
+		\includegraphics[width=0.31\textwidth]{./figures/approved_figs/mscaling.pdf} &
+		\includegraphics[width=0.31\textwidth]{./figures/approved_figs/fscaling.pdf} &
+		\includegraphics[width=0.31\textwidth]{./figures/approved_figs/nu.pdf}                   \\
+		(a)                                                                          & (b) & (c) \\
 	\end{tabular}
-	\caption{(a) $\ln F_q(M)$ vs $\ln(M)$, (b) $\ln F_2(M)$ vs $\ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ . }
+	\caption{(a) $\ln F_q(M)$ vs $\ln(M)$, (b) $\ln F_2(M)$ vs $\ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq \piteem \leq 1.0$ . }
 	\label{fig:results41}
 \end{figure}
 
@@ -504,26 +504,26 @@ for $ 0.4 \leq p_T \leq 1.0$. Variation of $\nu$ with centrality is shown in Fig
 		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin1/nu.png}                   \\
 		(a)                                                                             & (b) & (c) \\
 	\end{tabular}
-	\caption{(a) $\ln F_q(M)$ vs $\ln(M)$, (b) $\ln F_2(M)$ vs $\ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 0.6$ . }
+	\caption{(a) $\ln F_q(M)$ vs $\ln(M)$, (b) $\ln F_2(M)$ vs $\ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq \piteem \leq 0.6$ . }
 	\label{fig:results46}
 \end{figure}
 
 \begin{figure}
 	\centering
 	\begin{tabular}{ccc}
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dq.png}    &
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dqval.png} &
-		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/lambda.png}            \\
-		(a)                                                                          & (b) & (c) \\
+		\includegraphics[width=0.31\textwidth]{./figures/merged/data/bin2/dq.png} &
+		\includegraphics[width=0.31\textwidth]{./figures/dq_new.png}              &
+		\includegraphics[width=0.31\textwidth]{./figures/lambdaq_new.png}                     \\
+		(a)                                                                       & (b) & (c) \\
 	\end{tabular}
-	\caption{(a) Fitting to get value of $\phi_q$, and (b) Fractal dimension $D_q$ vs $q$, and (c) $\lambda_q$ vs $q$ for $ 0.4 \leq p_T \leq 1.0$ . }
+	\caption{(a) Fitting to get value of $\phi_q$, and (b) Fractal dimension $D_q$ vs $q$, and (c) $\lambda_q$ vs $q$ for $ 0.4 \leq \piteem \leq 1.0$ . }
 	\label{fig:results41frac}
 \end{figure}
 
 \begin{figure}
 	\centering
 	\includegraphics[width=0.6\columnwidth]{./figures/mscalingcomp2.png}
-	\caption{Comparison of $ln F_q(M)$ vs $ln(M)$ between 2.76 TeV and 5.02 TeV for $ 0.4 \leq p_T \leq 1.0$. }
+	\caption{Comparison of $ln F_q(M)$ vs $ln(M)$ between 2.76 TeV and 5.02 TeV for $ 0.4 \leq \piteem \leq 1.0$. }
 	\label{fig:mscalingcomp}
 \end{figure}
 
@@ -536,7 +536,7 @@ for $ 0.4 \leq p_T \leq 1.0$. Variation of $\nu$ with centrality is shown in Fig
 			\includegraphics[width=0.31\textwidth]{./figures/15o/nu1per41768.png}             \\
 			(a)                                                                   & (b) & (c) \\
 		\end{tabular}
-		\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 1\% acceptance. }
+		\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq \piteem \leq 1.0$ for 1\% acceptance. }
 		\label{fig:results1per}
 	\end{figure}
 
@@ -548,23 +548,23 @@ for $ 0.4 \leq p_T \leq 1.0$. Variation of $\nu$ with centrality is shown in Fig
 			\includegraphics[width=0.31\textwidth]{./figures/15o/nup5per41768.png}             \\
 			(a)                                                                    & (b) & (c) \\
 		\end{tabular}
-		\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq p_T \leq 1.0$ for 0.5\% acceptance. }
+		\caption{(a) $\ln F_q(M) vs \ln(M)$, (b) $\ln F_2(M) vs \ln(M)$, and (c) Scaling sxponent, $\nu$ for $ 0.4 \leq \piteem \leq 1.0$ for 0.5\% acceptance. }
 		\label{fig:resultsp5per}
 	\end{figure}
 
 \fi
 \subsection{Comparison with 2.76 TeV}
 \label{sec:comp}
-The results obtained for 5.02 TeV are compared with the results obtained for 2.76 TeV in this section. The comparison is done for the $p_T$ range $0.4 \leq p_T \leq 1.0$ in \ref{fig:mscalingcomp}. The large difference is observed in the $ln F_q(M)$ vs $ln(M)$ plot. The difference is due to the fact that the multiplicities are different for the two energies. This will be discussed here and was shown in PF presentation. Figure \ref*{fig:avbincon} shows the average bin content comparison for 2.76 TeV, 5.02 TeV (also Xe-Xe). It also shows how the difference between the two energies arises when we move to smaller and smaller $M$ bins. Couple of $p_T$ ranges were chosen to check the difference between the two energies, and the difference is consistent across all the $p_T$ bins. Figure \ref{fig:comp1} shows the same M-scaling difference for $ 0.8 \leq p_T \leq 1.2$ and the multiplicity distributions for the same $p_T$ range. The multiplicity distributions are different for the two energies. Further, another $p_T$ range is chosen such that the multiplcity difference between the two energies is minimum. Figure \ref{fig:comp2}(a) shows the multiplicity distributions for one such bi6n $0.83 \leq p_T \leq 1.17$, where the mean multiplcity is similar for both the energies. The shift in the data points on M-scaling plot can now be seen towards 2.76 TeV \ref{fig:comp2}(b). This gives us an insight into the multiplicity effect on the observable.
+The results obtained for 5.02 TeV are compared with the results obtained for 2.76 TeV in this section. The comparison is done for the \pitee range $0.4 \leq \piteem \leq 1.0$ in \ref{fig:mscalingcomp}. The large difference is observed in the $ln F_q(M)$ vs $ln(M)$ plot. The difference is due to the fact that the multiplicities are different for the two energies. This will be discussed here and was shown in PF presentation. Figure \ref*{fig:avbincon} shows the average bin content comparison for 2.76 TeV, 5.02 TeV (also Xe-Xe). It also shows how the difference between the two energies arises when we move to smaller and smaller $M$ bins. Couple of \pitee ranges were chosen to check the difference between the two energies, and the difference is consistent across all the \pitee bins. Figure \ref{fig:comp1} shows the same M-scaling difference for $ 0.8 \leq \piteem \leq 1.2$ and the multiplicity distributions for the same \pitee range. The multiplicity distributions are different for the two energies. Further, another \pitee range is chosen such that the multiplcity difference between the two energies is minimum. Figure \ref{fig:comp2}(a) shows the multiplicity distributions for one such bi6n $0.83 \leq \piteem \leq 1.17$, where the mean multiplcity is similar for both the energies. The shift in the data points on M-scaling plot can now be seen towards 2.76 TeV \ref{fig:comp2}(b). This gives us an insight into the multiplicity effect on the observable.
 
- \begin{figure}
+\begin{figure}
 	\centering
 	\begin{tabular}{cc}
 		\includegraphics[width=0.45\textwidth]{./figures/comparison/avbinvsMwxebin2.png} &
 		\includegraphics[width=0.45\textwidth]{./figures/comparison/lnFqvsavbinwoxe.png}       \\
-		(a)                                                                         & (b) \\
+		(a)                                                                              & (b) \\
 	\end{tabular}
-	\caption{(a)Average number of particles within a bin ($<n_i>$) for  $ 0.4 \leq p_T \leq 1.0$ and (b) $\ln F_q$ vs $\ln <n_i>$ comaprison for 5.02 TeV and 2.76 TeV.}
+	\caption{(a)Average number of particles within a bin ($<n_i>$) for  $ 0.4 \leq \piteem \leq 1.0$ and (b) $\ln F_q$ vs $\ln <n_i>$ comaprison for 5.02 TeV and 2.76 TeV.}
 	\label{fig:avbincon}
 \end{figure}
 
@@ -572,10 +572,10 @@ The results obtained for 5.02 TeV are compared with the results obtained for 2.7
 	\centering
 	\begin{tabular}{cc}
 		\includegraphics[width=0.45\textwidth]{./figures/comparison/multdist1.png} &
-		\includegraphics[width=0.45\textwidth]{./figures/comparison/comparison.png}       \\
-		(a)                                                                         & (b) \\
+		\includegraphics[width=0.45\textwidth]{./figures/comparison/comparison.png}      \\
+		(a)                                                                        & (b) \\
 	\end{tabular}
-	\caption{(a) Multiplicity distributions for $ 0.8 \leq p_T \leq 1.2$ and (b) M-scaling comaprison for 5.02 TeV and 2.76 TeV.}
+	\caption{(a) Multiplicity distributions for $ 0.8 \leq \piteem \leq 1.2$ and (b) M-scaling comaprison for 5.02 TeV and 2.76 TeV.}
 	\label{fig:comp1}
 \end{figure}
 
@@ -583,55 +583,147 @@ The results obtained for 5.02 TeV are compared with the results obtained for 2.7
 	\centering
 	\begin{tabular}{cc}
 		\includegraphics[width=0.45\textwidth]{./figures/comparison/multdist2.png} &
-		\includegraphics[width=0.45\textwidth]{./figures/comparison/comparison12.png}       \\
-		(a)                                                                         & (b) \\
+		\includegraphics[width=0.45\textwidth]{./figures/comparison/comparison12.png}    \\
+		(a)                                                                        & (b) \\
 	\end{tabular}
-	\caption{(a) Multiplicity distributions for $ 0.8 \leq p_T \leq 1.2$, $ 0.83 \leq p_T \leq 1.17$ and (b) M-scaling comaprison for 5.02 TeV and 2.76 TeV.}
+	\caption{(a) Multiplicity distributions for $ 0.8 \leq \piteem \leq 1.2$, $ 0.83 \leq \piteem \leq 1.17$ and (b) M-scaling comaprison for 5.02 TeV and 2.76 TeV.}
 	\label{fig:comp2}
 \end{figure}
 
 \begin{figure}
 	\centering
-	\includegraphics[width=0.8\columnwidth]{./figures/hijcomp.png}
-	\caption{Comparison of data with HIJING  and EPOSLHC for $ 0.4 \leq p_T \leq 1.0$, different orders ($q$) of NFM.}
+	\includegraphics[width=0.8\columnwidth]{./figures/approved_figs/datavsmc_2.pdf}
+	\caption{Comparison of data with HIJING  and EPOSLHC for $ 0.4 \leq \piteem \leq 1.0$, different orders ($q$) of NFM.}
 	\label{fig:datavsmc}
 \end{figure}
 \begin{figure}
 	\centering
 	\begin{tabular}{cc}
-		\includegraphics[width=0.45\textwidth]{./figures/nuvspt.png} &
-		\includegraphics[width=0.45\textwidth]{./figures/nuvspt1.png}       \\
-		(a)                                                                         & (b) \\
+		\includegraphics[width=0.45\textwidth]{./figures/approved_figs/nusp.pdf} &
+		\includegraphics[width=0.45\textwidth]{./figures/approved_figs/nulp.pdf}       \\
+		(a)                                                                      & (b) \\
 	\end{tabular}
-	\caption{(a) Scaling exponent, $\nu$ for $ 0.4 \leq p_T \leq 0.6$, $ 0.6 \leq p_T \leq 0.8$ and (b)$ 0.4 \leq p_T \leq 1.0$, $ 0.4 \leq p_T \leq 1.0$ and their comparison with 2.76 TeV values.}
+	\caption{(a) Scaling exponent, $\nu$ for $ 0.4 \leq \piteem \leq 0.6$, $ 0.6 \leq \piteem \leq 0.8$ and (b)$ 0.4 \leq \piteem \leq 1.0$, $ 0.4 \leq \piteem \leq 1.0$ and their comparison with 2.76 TeV values.}
 	\label{fig:valnu}
 \end{figure}
 \begin{figure}
 	\centering
-	\includegraphics[width=0.6\columnwidth]{./figures/nuvscent.png}
-	\caption{Scaling exponent for $ 0.4 \leq p_T \leq 1.0$ with different centrality ranges. }
+	\includegraphics[width=0.6\columnwidth]{./figures/approved_figs/nuvscent.pdf}
+	\caption{Scaling exponent for $ 0.4 \leq \piteem \leq 1.0 $ and $ 0.4 \leq \piteem \leq 0.6$ with different centrality ranges. }
 	\label{fig:nuvscent}
 \end{figure}
 
 \begin{figure}
 	\centering
 	\begin{tabular}{cc}
-		\includegraphics[width=0.45\textwidth]{./figures/dqwithxe.png} &
-		\includegraphics[width=0.45\textwidth]{./figures/lambdacompwxe.png}       \\
-		(a)                                                                         & (b) \\
+		\includegraphics[width=0.45\textwidth]{./figures/dq_new.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/lambdaq_new.png}  \\
+		(a)                                                          & (b) \\
 	\end{tabular}
-	\caption{(a) $D_q$ and (b) $\lambda_q$ for $ 0.4 \leq p_T \leq 1.0$ for 5.02 TeV and comparison with 2.76 TeV, HIJING, EPOS-LHC, Xe-Xe.}
+	\caption{(a) $D_q$ and (b) $\lambda_q$ for $ 0.4 \leq \piteem \leq 1.0$ for 5.02 TeV and comparison with 2.76 TeV, HIJING, EPOS-LHC, Xe-Xe.}
 	\label{fig:fractalres}
 \end{figure}
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \subsection{Centrality bin width dependence}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+A study was done to check the centrality bin width dependence of the results, specifically $F_q(M)$. The centrality bin width was varied from 0\% to 1\%, 1\% to 2\%, 2\% to 3\%, 3\% to 4\% and 4\% to 5\%. The results are shown in Figure \ref{fig:centbinwidth}. It can be seen that the results are consistent for all the centrality ranges for all the studied \pitee bins. In the figure \ref{fig:centbinwidth}(a), the results for $ 0.4 \leq \piteem \leq 0.6$ GeV/\emph{c} are shown. The results for $ 0.4 \leq \piteem \leq 1.0$ GeV/\emph{c} are shown in Figure \ref{fig:centbinwidth}(b). The corresonding multiplicity distributions are shown in Figure \ref{fig:centbinwidthmult} respectively. There is a little decrease in multiplcity as we go to higher centralities, but this has no effect on the results.
+
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/centbinning/FQBIN1.png} &
+		\includegraphics[width=0.45\textwidth]{./figures/centbinning/FQBIN2.pdf}       \\
+		(a)                                                                      & (b) \\
+	\end{tabular}
+	\caption{(a) $ 0.4 \leq \piteem \leq 0.6$ GeV/\emph{c} (b) $ 0.4 \leq \piteem \leq 1.0$ GeV/\emph{c}.}
+	\label{fig:centbinwidth}
+\end{figure}
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/centbinning/MULTIBIN1.pdf} &
+		\includegraphics[width=0.45\textwidth]{./figures/centbinning/MULTBIN2.png}        \\
+		(a)                                                                         & (b) \\
+	\end{tabular}
+	\caption{(a) $ 0.4 \leq \piteem \leq 0.6$ GeV/\emph{c} (b) $ 0.4 \leq \piteem \leq 1.0$ GeV/\emph{c} is in log, because of the difference in the peaks. Mean values in both the plots are shown with similar colors for the distributions and the text.}
+	\label{fig:centbinwidthmult}
+\end{figure}
+
+%%%%%%%%%%%  subection %%%%%%%%%%%
+\subsection{Eta study}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Results are also studied in different eta ranges to check any change in the results. The results are shown in Figure \ref{fig:etastudy} for $ 0.4 \leq \piteem \leq 0.6$ GeV/\emph{c} and $ 0.4 \leq \piteem \leq 1.0$ GeV/\emph{c}. The results are consistent between the two $\eta$ ranges: $-0.8 \leq \eta \leq -0.2$ and $0.2 \leq \eta \leq 0.8$. Eta distribution is shown in \ref{fig:etastudyqa}. The multiplicity distributions are shown in Figure \ref{fig:etastudymult} for the two $eta$ ranges for both the \pitee bins. These resulst are also compared with the $\eta$ range: $|\eta| < 0.8$ in Figure \ref{fig:etastudycomp}. There is a difference between the small ranges and the complete range.
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/etastudy/eta.pdf}
+	\caption{$\eta$ distribution.}
+	\label{fig:etastudyqa}
+\end{figure}
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/etastudy/bin1.pdf} &
+		\includegraphics[width=0.45\textwidth]{./figures/etastudy/bin2.png}       \\
+		(a)                                                                 & (b) \\
+	\end{tabular}
+	\caption{(a) $ 0.4 \leq \piteem \leq 0.6$ GeV/\emph{c} (b) $ 0.4 \leq \piteem \leq 1.0$ GeV/\emph{c}.}
+	\label{fig:etastudy}
+\end{figure}
+
+\begin{figure}
+	\centering
+	\begin{tabular}{cc}
+		\includegraphics[width=0.45\textwidth]{./figures/etastudy/mult1.pdf} &
+		\includegraphics[width=0.45\textwidth]{./figures/etastudy/mult2.pdf}       \\
+		(a)                                                                  & (b) \\
+	\end{tabular}
+	\caption{Multiplicity distributions of $ 0.4 \leq \piteem \leq 0.6$ GeV/\emph{c} and $ 0.4 \leq \piteem \leq 1.0$ GeV/\emph{c} for (a) $-0.8 \leq \eta \leq -0.2$ and (b) $0.2 \leq \eta \leq 0.8$ respectively. The colored text shows the mean values of the distributions.}
+	\label{fig:etastudymult}
+\end{figure}
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/etastudy/bin2COMP.png}
+	\caption{Comparison of $ 0.4 \leq \piteem \leq 1.0$ GeV/\emph{c} for $-0.8 \leq \eta \leq -0.2$, $0.2 \leq \eta \leq 0.8$ and $|\eta| < 0.8$.}
+	\label{fig:etastudycomp}
+\end{figure}
+
+%%%%%%%%%%%  subection %%%%%%%%%%%
+\subsection{Mean \pitee study}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Mean \pitee was calculated for the dataset within the cuts mentioned in Section \ref{sec:trackselection}. Then around this mean value, the \pitee range was varied by 0.1 GeV/\emph{c}. Factorial Moments, \fq were calculated for these \pitee bins and the results are shown in Figure \ref{fig:meanptstudy}. It can be seen that all the results are consistent with each other except the smallest bin $ 0.62 \leq \piteem \leq 0.82$ GeV/\emph{c}. This bin is not consistent with the other bins. MUltiplicity distribution for these bins are given in Figure \ref{fig:meanptstudyqa}. All the multiplcity distributions have an overlap except the smallest bin. This bin has a lower multiplicity than the other bins.
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/meanpt/fqvsm.png}
+	\caption{Comparison between the \fq(M) for $ 0.62 \leq \piteem \leq 0.82$ GeV/\emph{c}, $ 0.52 \leq \piteem \leq 0.92$ GeV/\emph{c}, $ 0.42 \leq \piteem \leq 1.02$ GeV/\emph{c} and $ 0.32 \leq \piteem \leq 1.12$ GeV/\emph{c}.}
+	\label{fig:meanptstudy}
+\end{figure}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/meanpt/multiplicityMPT.png}
+	\caption{Multiplicity distributions for $ 0.62 \leq \piteem \leq 0.82$ GeV/\emph{c}, $ 0.52 \leq \piteem \leq 0.92$ GeV/\emph{c}, $ 0.42 \leq \piteem \leq 1.02$ GeV/\emph{c} and $ 0.32 \leq \piteem \leq 1.12$ GeV/\emph{c}.}
+	\label{fig:meanptstudyqa}
+\end{figure}
+
+
+%%%%%%%%%%%  subection %%%%%%%%%%%
+\subsection{Same multiplicity study}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+In this case, we choose \pitee bin widths that have the same multiplcity within the cuts mentioned in Section \ref{sec:trackselection}. The \pitee bins are shown in Figure \ref{fig:samemultstudyqa}.
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\columnwidth]{./figures/samemult/multiplicity.png}
+	\caption{Multiplicity distributions for \pitee bin widths with same mean multiplicity.}
+	\label{fig:samemultstudyqa}
+\end{figure}
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{Summary and discussion}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 The study reports the results for intermittency analysis of charged particles
-in Pb-Pb collisions at 5.02 TeV for various $p_T$ bin widths at 0-5\%
-centrality and midrapidity $|\eta| < 0.8$. It reports the scaling exponent for different $p_T$ bins and centrality ranges. The results are compared with the results from 2.76 TeV and HIJING and EPOSLHC models. A scaling behavior in ALICE data can be seen, which is not explained by the models (HIJING, EPOS-LHC). This scaling behavior is also seen in the 2.76 TeV data. The scaling exponent is found to be independent of centrality within the systematic errors. The results for fractal dimensions are also reported and compared with 2.76 TeV. The results show the monofractal behavior in both the energies.
+in Pb-Pb collisions at 5.02 TeV for various \pitee bin widths at 0-5\%
+centrality and midrapidity $|\eta| < 0.8$. It reports the scaling exponent for different \pitee bins and centrality ranges. The results are compared with the results from 2.76 TeV and HIJING and EPOS-LHC models. A scaling behavior in ALICE data can be seen, which is not explained by the models (HIJING, EPOS-LHC). This scaling behavior is also seen in the 2.76 TeV data. The scaling exponent is found to be independent of centrality within the systematic errors. The results for fractal dimensions are also reported and compared with 2.76 TeV. The results show the monofractal behavior in both the energies.
 %%%%%%%%%%%  subection %%%%%%%%%%%
 \section{ Links of the PAG presentations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
